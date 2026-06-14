@@ -1,0 +1,2348 @@
+[0m18:07:15.923393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5dbb57c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5d601bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5ef13620>]}
+
+
+============================== 18:07:15.927671 | ec83cc8c-2c31-4fe3-82b6-919b7baaca96 ==============================
+[0m18:07:15.927671 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:07:15.928250 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'printer_width': '80', 'fail_fast': 'False', 'version_check': 'True', 'empty': 'None', 'profiles_dir': '.', 'invocation_command': 'dbt seed --profiles-dir .', 'quiet': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'log_path': '/home/claude/airbnb_analytics/dbt_project/logs', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'write_json': 'True', 'introspect': 'True', 'static_parser': 'True', 'log_cache_events': 'False', 'use_colors': 'True'}
+[0m18:07:16.202400 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5fe19ca0>]}
+[0m18:07:16.279657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5cf644d0>]}
+[0m18:07:16.282529 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m18:07:16.382849 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m18:07:16.383608 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:07:16.383982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5892c9b0>]}
+[0m18:07:17.970942 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'silver_listings'
+in package 'airbnb_analytics' (models/silver/schema.yml). Arguments to generic
+tests should be nested under the `arguments` property.
+[0m18:07:17.971656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f58631b50>]}
+[0m18:07:18.097753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f53fe1fa0>]}
+[0m18:07:18.206870 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:18.209517 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:18.222149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f53ec8aa0>]}
+[0m18:07:18.222872 [info ] [MainThread]: Found 10 models, 16 data tests, 1 seed, 485 macros
+[0m18:07:18.223218 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f587d6240>]}
+[0m18:07:18.225559 [info ] [MainThread]: 
+[0m18:07:18.225963 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m18:07:18.226210 [info ] [MainThread]: 
+[0m18:07:18.226877 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m18:07:18.228308 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb'
+[0m18:07:18.470276 [debug] [ThreadPool]: Using duckdb connection "list_airbnb"
+[0m18:07:18.470875 [debug] [ThreadPool]: On list_airbnb: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"airbnb"'
+    
+  
+  
+[0m18:07:18.471168 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:18.502220 [debug] [ThreadPool]: SQL status: OK in 0.031 seconds
+[0m18:07:18.504213 [debug] [ThreadPool]: On list_airbnb: Close
+[0m18:07:18.505136 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airbnb, now create_airbnb_main_seeds)
+[0m18:07:18.505641 [debug] [ThreadPool]: Creating schema "database: "airbnb"
+schema: "main_seeds"
+"
+[0m18:07:18.513372 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_seeds"
+[0m18:07:18.513773 [debug] [ThreadPool]: On create_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_seeds"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='airbnb'
+        and type='sqlite'
+    
+  
+[0m18:07:18.514019 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:18.515756 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m18:07:18.517825 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_seeds"
+[0m18:07:18.518182 [debug] [ThreadPool]: On create_airbnb_main_seeds: BEGIN
+[0m18:07:18.518808 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:18.519060 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_seeds"
+[0m18:07:18.519322 [debug] [ThreadPool]: On create_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_seeds"} */
+
+    
+    
+        create schema if not exists "airbnb"."main_seeds"
+    
+[0m18:07:18.519931 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:18.520815 [debug] [ThreadPool]: On create_airbnb_main_seeds: COMMIT
+[0m18:07:18.521161 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_seeds"
+[0m18:07:18.521435 [debug] [ThreadPool]: On create_airbnb_main_seeds: COMMIT
+[0m18:07:18.525182 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m18:07:18.525557 [debug] [ThreadPool]: On create_airbnb_main_seeds: Close
+[0m18:07:18.533496 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_bronze'
+[0m18:07:18.533867 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airbnb_main_seeds, now list_airbnb_main_gold)
+[0m18:07:18.534736 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_seeds'
+[0m18:07:18.541169 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:18.546039 [debug] [ThreadPool]: On list_airbnb_main_bronze: BEGIN
+[0m18:07:18.546338 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:18.547281 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:18.547549 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:18.547777 [debug] [ThreadPool]: On list_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_bronze"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:18.551175 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_silver'
+[0m18:07:18.545236 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:18.553985 [debug] [ThreadPool]: On list_airbnb_main_seeds: BEGIN
+[0m18:07:18.554222 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:18.543442 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:18.554808 [debug] [ThreadPool]: On list_airbnb_main_gold: BEGIN
+[0m18:07:18.555046 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:18.555749 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:18.556034 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:18.556291 [debug] [ThreadPool]: On list_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_gold"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:18.558024 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m18:07:18.558357 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:18.558601 [debug] [ThreadPool]: On list_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_seeds"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_seeds'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:18.560399 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:18.561853 [debug] [ThreadPool]: On list_airbnb_main_seeds: ROLLBACK
+[0m18:07:18.553594 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:18.563995 [debug] [ThreadPool]: On list_airbnb_main_silver: BEGIN
+[0m18:07:18.564269 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:18.564956 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:18.565220 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:18.565496 [debug] [ThreadPool]: On list_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_silver"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:18.567144 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m18:07:18.568553 [debug] [ThreadPool]: On list_airbnb_main_gold: ROLLBACK
+[0m18:07:18.569448 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_gold'
+[0m18:07:18.569708 [debug] [ThreadPool]: On list_airbnb_main_gold: Close
+[0m18:07:18.570559 [debug] [ThreadPool]: SQL status: OK in 0.023 seconds
+[0m18:07:18.571898 [debug] [ThreadPool]: On list_airbnb_main_bronze: ROLLBACK
+[0m18:07:18.572757 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_bronze'
+[0m18:07:18.573021 [debug] [ThreadPool]: On list_airbnb_main_bronze: Close
+[0m18:07:18.563611 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_seeds'
+[0m18:07:18.573561 [debug] [ThreadPool]: On list_airbnb_main_seeds: Close
+[0m18:07:18.574738 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m18:07:18.576082 [debug] [ThreadPool]: On list_airbnb_main_silver: ROLLBACK
+[0m18:07:18.576988 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_silver'
+[0m18:07:18.577235 [debug] [ThreadPool]: On list_airbnb_main_silver: Close
+[0m18:07:18.578425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f53e1a510>]}
+[0m18:07:18.579027 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:18.579327 [debug] [MainThread]: On master: BEGIN
+[0m18:07:18.579586 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:07:18.580217 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:18.580521 [debug] [MainThread]: On master: COMMIT
+[0m18:07:18.580743 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:18.580963 [debug] [MainThread]: On master: COMMIT
+[0m18:07:18.581443 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:18.581694 [debug] [MainThread]: On master: Close
+[0m18:07:18.585924 [debug] [Thread-1 (]: Began running node seed.airbnb_analytics.seed_full_moon_dates
+[0m18:07:18.586546 [info ] [Thread-1 (]: 1 of 1 START seed file main_seeds.seed_full_moon_dates ......................... [RUN]
+[0m18:07:18.587187 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airbnb_main_silver, now seed.airbnb_analytics.seed_full_moon_dates)
+[0m18:07:18.587577 [debug] [Thread-1 (]: Began compiling node seed.airbnb_analytics.seed_full_moon_dates
+[0m18:07:18.587951 [debug] [Thread-1 (]: Began executing node seed.airbnb_analytics.seed_full_moon_dates
+[0m18:07:18.620817 [debug] [Thread-1 (]: Using duckdb connection "seed.airbnb_analytics.seed_full_moon_dates"
+[0m18:07:18.621466 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: BEGIN
+[0m18:07:18.621804 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:18.622850 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:18.623196 [debug] [Thread-1 (]: Using duckdb connection "seed.airbnb_analytics.seed_full_moon_dates"
+[0m18:07:18.623502 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "seed.airbnb_analytics.seed_full_moon_dates"} */
+
+    create table "airbnb"."main_seeds"."seed_full_moon_dates" ("full_moon_date" date)
+  
+[0m18:07:18.624401 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:18.637266 [debug] [Thread-1 (]: Using duckdb connection "seed.airbnb_analytics.seed_full_moon_dates"
+[0m18:07:18.637853 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: 
+          COPY "airbnb"."main_seeds"."seed_full_moon_dates" FROM '/home/claude/airbnb_analytics/dbt_project/seeds/seed_full_moon_dates.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m18:07:18.643383 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m18:07:18.649876 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.airbnb_analytics.seed_full_moon_dates"
+[0m18:07:18.666451 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: COMMIT
+[0m18:07:18.667134 [debug] [Thread-1 (]: Using duckdb connection "seed.airbnb_analytics.seed_full_moon_dates"
+[0m18:07:18.667514 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: COMMIT
+[0m18:07:18.694284 [debug] [Thread-1 (]: SQL status: OK in 0.026 seconds
+[0m18:07:18.697013 [debug] [Thread-1 (]: On seed.airbnb_analytics.seed_full_moon_dates: Close
+[0m18:07:18.699138 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ec83cc8c-2c31-4fe3-82b6-919b7baaca96', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5e017320>]}
+[0m18:07:18.699793 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file main_seeds.seed_full_moon_dates ..................... [[32mINSERT 72[0m in 0.11s]
+[0m18:07:18.700379 [debug] [Thread-1 (]: Finished running node seed.airbnb_analytics.seed_full_moon_dates
+[0m18:07:18.702177 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:18.702528 [debug] [MainThread]: On master: BEGIN
+[0m18:07:18.702915 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:07:18.703730 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:18.704008 [debug] [MainThread]: On master: COMMIT
+[0m18:07:18.704270 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:18.704491 [debug] [MainThread]: On master: COMMIT
+[0m18:07:18.705081 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:18.705370 [debug] [MainThread]: On master: Close
+[0m18:07:18.705770 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:07:18.706002 [debug] [MainThread]: Connection 'list_airbnb_main_gold' was properly closed.
+[0m18:07:18.706204 [debug] [MainThread]: Connection 'list_airbnb_main_bronze' was properly closed.
+[0m18:07:18.706447 [debug] [MainThread]: Connection 'list_airbnb_main_seeds' was properly closed.
+[0m18:07:18.706612 [debug] [MainThread]: Connection 'seed.airbnb_analytics.seed_full_moon_dates' was properly closed.
+[0m18:07:18.706945 [info ] [MainThread]: 
+[0m18:07:18.707222 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.48 seconds (0.48s).
+[0m18:07:18.707894 [debug] [MainThread]: Command end result
+[0m18:07:18.738455 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:18.741532 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:18.747767 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/claude/airbnb_analytics/dbt_project/target/run_results.json
+[0m18:07:18.748167 [info ] [MainThread]: 
+[0m18:07:18.748619 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:07:18.748891 [info ] [MainThread]: 
+[0m18:07:18.749152 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m18:07:18.749685 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m18:07:18.751108 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": true, "command_wall_clock_time": 2.8952808, "process_in_blocks": "40552", "process_kernel_time": 0.239582, "process_mem_max_rss": "169900", "process_out_blocks": "7432", "process_user_time": 4.24561}
+[0m18:07:18.751632 [debug] [MainThread]: Command `dbt seed` succeeded at 18:07:18.751527 after 2.90 seconds
+[0m18:07:18.751993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5da9bd40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f5d2d1370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7f585378c0>]}
+[0m18:07:18.752347 [debug] [MainThread]: Flushing usage events
+[0m18:07:18.972171 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:07:21.481118 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b6b544a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b49726f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b599fe30>]}
+
+
+============================== 18:07:21.485029 | 3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f ==============================
+[0m18:07:21.485029 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:07:21.485917 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': '.', 'log_path': '/home/claude/airbnb_analytics/dbt_project/logs', 'use_experimental_parser': 'False', 'log_format': 'default', 'write_json': 'True', 'printer_width': '80', 'indirect_selection': 'eager', 'target_path': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'version_check': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'warn_error': 'None', 'empty': 'False', 'introspect': 'True', 'no_print': 'None', 'partial_parse': 'True', 'quiet': 'False'}
+[0m18:07:21.737522 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b3b2cda0>]}
+[0m18:07:21.807843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b6921310>]}
+[0m18:07:21.809949 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m18:07:21.906532 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m18:07:22.038228 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:07:22.038818 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:07:22.039083 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:07:22.096567 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44af513800>]}
+[0m18:07:22.202912 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:22.205681 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:22.217309 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44af2f9460>]}
+[0m18:07:22.217907 [info ] [MainThread]: Found 10 models, 16 data tests, 1 seed, 485 macros
+[0m18:07:22.218456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44af12e390>]}
+[0m18:07:22.220941 [info ] [MainThread]: 
+[0m18:07:22.221543 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m18:07:22.222053 [info ] [MainThread]: 
+[0m18:07:22.222930 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m18:07:22.228693 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb'
+[0m18:07:22.229315 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb'
+[0m18:07:22.248682 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb'
+[0m18:07:22.277850 [debug] [ThreadPool]: Using duckdb connection "list_airbnb"
+[0m18:07:22.278443 [debug] [ThreadPool]: Using duckdb connection "list_airbnb"
+[0m18:07:22.279419 [debug] [ThreadPool]: On list_airbnb: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"airbnb"'
+    
+  
+  
+[0m18:07:22.279664 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:22.278752 [debug] [ThreadPool]: Using duckdb connection "list_airbnb"
+[0m18:07:22.282431 [debug] [ThreadPool]: On list_airbnb: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"airbnb"'
+    
+  
+  
+[0m18:07:22.282821 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:22.279089 [debug] [ThreadPool]: On list_airbnb: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"airbnb"'
+    
+  
+  
+[0m18:07:22.283091 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:22.295566 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m18:07:22.297296 [debug] [ThreadPool]: On list_airbnb: Close
+[0m18:07:22.298414 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m18:07:22.299747 [debug] [ThreadPool]: On list_airbnb: Close
+[0m18:07:22.301046 [debug] [ThreadPool]: SQL status: OK in 0.021 seconds
+[0m18:07:22.302191 [debug] [ThreadPool]: On list_airbnb: Close
+[0m18:07:22.303018 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airbnb, now create_airbnb_main_silver)
+[0m18:07:22.303523 [debug] [ThreadPool]: Creating schema "database: "airbnb"
+schema: "main_silver"
+"
+[0m18:07:22.311025 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_silver"
+[0m18:07:22.311591 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airbnb, now create_airbnb_main_bronze)
+[0m18:07:22.311948 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airbnb, now create_airbnb_main_gold)
+[0m18:07:22.313183 [debug] [ThreadPool]: Creating schema "database: "airbnb"
+schema: "main_gold"
+"
+[0m18:07:22.312368 [debug] [ThreadPool]: On create_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_silver"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='airbnb'
+        and type='sqlite'
+    
+  
+[0m18:07:22.315681 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.316999 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.312822 [debug] [ThreadPool]: Creating schema "database: "airbnb"
+schema: "main_bronze"
+"
+[0m18:07:22.315383 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:22.320953 [debug] [ThreadPool]: On create_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_gold"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='airbnb'
+        and type='sqlite'
+    
+  
+[0m18:07:22.321183 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.322385 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.320653 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_bronze"
+[0m18:07:22.324074 [debug] [ThreadPool]: On create_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_bronze"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='airbnb'
+        and type='sqlite'
+    
+  
+[0m18:07:22.324369 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.325366 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.318587 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_silver"
+[0m18:07:22.326942 [debug] [ThreadPool]: On create_airbnb_main_silver: BEGIN
+[0m18:07:22.327440 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:22.327690 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_silver"
+[0m18:07:22.327897 [debug] [ThreadPool]: On create_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_silver"} */
+
+    
+    
+        create schema if not exists "airbnb"."main_silver"
+    
+[0m18:07:22.328443 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:22.329281 [debug] [ThreadPool]: On create_airbnb_main_silver: COMMIT
+[0m18:07:22.329547 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_silver"
+[0m18:07:22.329757 [debug] [ThreadPool]: On create_airbnb_main_silver: COMMIT
+[0m18:07:22.323786 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:22.330461 [debug] [ThreadPool]: On create_airbnb_main_gold: BEGIN
+[0m18:07:22.330965 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:22.331255 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:22.331480 [debug] [ThreadPool]: On create_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_gold"} */
+
+    
+    
+        create schema if not exists "airbnb"."main_gold"
+    
+[0m18:07:22.326611 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_bronze"
+[0m18:07:22.331810 [debug] [ThreadPool]: On create_airbnb_main_bronze: BEGIN
+[0m18:07:22.332232 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:22.332485 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_bronze"
+[0m18:07:22.332797 [debug] [ThreadPool]: On create_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_bronze"} */
+
+    
+    
+        create schema if not exists "airbnb"."main_bronze"
+    
+[0m18:07:22.340740 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m18:07:22.342124 [debug] [ThreadPool]: On create_airbnb_main_gold: COMMIT
+[0m18:07:22.342540 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:22.343424 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m18:07:22.343729 [debug] [ThreadPool]: SQL status: OK in 0.014 seconds
+[0m18:07:22.345356 [debug] [ThreadPool]: On create_airbnb_main_silver: Close
+[0m18:07:22.344018 [debug] [ThreadPool]: On create_airbnb_main_gold: COMMIT
+[0m18:07:22.345022 [debug] [ThreadPool]: On create_airbnb_main_bronze: COMMIT
+[0m18:07:22.346574 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_bronze"
+[0m18:07:22.346897 [debug] [ThreadPool]: On create_airbnb_main_bronze: COMMIT
+[0m18:07:22.347503 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m18:07:22.347775 [debug] [ThreadPool]: On create_airbnb_main_gold: Close
+[0m18:07:22.349153 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m18:07:22.349476 [debug] [ThreadPool]: On create_airbnb_main_bronze: Close
+[0m18:07:22.351685 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airbnb_main_gold, now list_airbnb_main_silver)
+[0m18:07:22.358411 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:22.359235 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airbnb_main_bronze, now list_airbnb_main_bronze)
+[0m18:07:22.359755 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airbnb_main_silver, now list_airbnb_main_gold)
+[0m18:07:22.360151 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_seeds'
+[0m18:07:22.360556 [debug] [ThreadPool]: On list_airbnb_main_silver: BEGIN
+[0m18:07:22.481674 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.364648 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:22.483085 [debug] [ThreadPool]: On list_airbnb_main_bronze: BEGIN
+[0m18:07:22.483395 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.484023 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.484356 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:22.484584 [debug] [ThreadPool]: On list_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_bronze"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:22.481116 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:22.489528 [debug] [ThreadPool]: On list_airbnb_main_seeds: BEGIN
+[0m18:07:22.489795 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:22.486517 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:22.490812 [debug] [ThreadPool]: On list_airbnb_main_gold: BEGIN
+[0m18:07:22.491033 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:22.491628 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.491876 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:22.492089 [debug] [ThreadPool]: On list_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_gold"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:22.482639 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.492919 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:22.493189 [debug] [ThreadPool]: On list_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_silver"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:22.490463 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:22.494828 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:22.495101 [debug] [ThreadPool]: On list_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_seeds"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_seeds'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:22.497080 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m18:07:22.498576 [debug] [ThreadPool]: On list_airbnb_main_silver: ROLLBACK
+[0m18:07:22.500299 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m18:07:22.504329 [debug] [ThreadPool]: On list_airbnb_main_seeds: ROLLBACK
+[0m18:07:22.500726 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m18:07:22.505635 [debug] [ThreadPool]: On list_airbnb_main_bronze: ROLLBACK
+[0m18:07:22.502776 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_silver'
+[0m18:07:22.505986 [debug] [ThreadPool]: On list_airbnb_main_silver: Close
+[0m18:07:22.501477 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m18:07:22.508315 [debug] [ThreadPool]: On list_airbnb_main_gold: ROLLBACK
+[0m18:07:22.509058 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_gold'
+[0m18:07:22.509340 [debug] [ThreadPool]: On list_airbnb_main_gold: Close
+[0m18:07:22.510268 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_bronze'
+[0m18:07:22.507128 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_seeds'
+[0m18:07:22.510782 [debug] [ThreadPool]: On list_airbnb_main_seeds: Close
+[0m18:07:22.510513 [debug] [ThreadPool]: On list_airbnb_main_bronze: Close
+[0m18:07:22.512245 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad2943e0>]}
+[0m18:07:22.512728 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:22.512963 [debug] [MainThread]: On master: BEGIN
+[0m18:07:22.513278 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:07:22.513982 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:22.514359 [debug] [MainThread]: On master: COMMIT
+[0m18:07:22.514691 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:22.514925 [debug] [MainThread]: On master: COMMIT
+[0m18:07:22.515423 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:22.515673 [debug] [MainThread]: On master: Close
+[0m18:07:22.518228 [debug] [Thread-1 (]: Began running node model.airbnb_analytics.bronze_hosts
+[0m18:07:22.519428 [debug] [Thread-2 (]: Began running node model.airbnb_analytics.bronze_listings
+[0m18:07:22.518864 [info ] [Thread-1 (]: 1 of 10 START sql view model main_bronze.bronze_hosts .......................... [RUN]
+[0m18:07:22.520500 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airbnb_main_seeds, now model.airbnb_analytics.bronze_hosts)
+[0m18:07:22.520799 [debug] [Thread-1 (]: Began compiling node model.airbnb_analytics.bronze_hosts
+[0m18:07:22.520034 [info ] [Thread-2 (]: 2 of 10 START sql view model main_bronze.bronze_listings ....................... [RUN]
+[0m18:07:22.528286 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_airbnb_main_gold, now model.airbnb_analytics.bronze_listings)
+[0m18:07:22.528869 [debug] [Thread-2 (]: Began compiling node model.airbnb_analytics.bronze_listings
+[0m18:07:22.532662 [debug] [Thread-2 (]: Writing injected SQL for node "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.533050 [debug] [Thread-3 (]: Began running node model.airbnb_analytics.bronze_reviews
+[0m18:07:22.534771 [info ] [Thread-3 (]: 3 of 10 START sql view model main_bronze.bronze_reviews ........................ [RUN]
+[0m18:07:22.535253 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_airbnb_main_bronze, now model.airbnb_analytics.bronze_reviews)
+[0m18:07:22.535565 [debug] [Thread-3 (]: Began compiling node model.airbnb_analytics.bronze_reviews
+[0m18:07:22.538083 [debug] [Thread-3 (]: Writing injected SQL for node "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.534021 [debug] [Thread-1 (]: Writing injected SQL for node "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.539264 [debug] [Thread-1 (]: Began executing node model.airbnb_analytics.bronze_hosts
+[0m18:07:22.550319 [debug] [Thread-2 (]: Began executing node model.airbnb_analytics.bronze_listings
+[0m18:07:22.550821 [debug] [Thread-3 (]: Began executing node model.airbnb_analytics.bronze_reviews
+[0m18:07:22.599113 [debug] [Thread-3 (]: Writing runtime sql for node "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.602035 [debug] [Thread-1 (]: Writing runtime sql for node "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.599869 [debug] [Thread-2 (]: Writing runtime sql for node "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.603122 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.603515 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: BEGIN
+[0m18:07:22.603781 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:22.604783 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.605108 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.605435 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_listings"} */
+
+  
+  create view "airbnb"."main_bronze"."bronze_listings__dbt_tmp" as (
+    -- Bronze layer: raw ingestion of listings data
+
+
+SELECT *
+FROM read_csv_auto('/home/claude/airbnb_analytics/listings.csv', header=true)
+  );
+
+[0m18:07:22.606400 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.606750 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: BEGIN
+[0m18:07:22.607014 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:22.607770 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.608073 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.608392 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_reviews"} */
+
+  
+  create view "airbnb"."main_bronze"."bronze_reviews__dbt_tmp" as (
+    -- Bronze layer: raw ingestion of reviews data
+
+
+SELECT *
+FROM read_csv_auto('/home/claude/airbnb_analytics/reviews.csv', header=true)
+  );
+
+[0m18:07:22.610987 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.611313 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: BEGIN
+[0m18:07:22.611567 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:22.612358 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.612661 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.612915 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_hosts"} */
+
+  
+  create view "airbnb"."main_bronze"."bronze_hosts__dbt_tmp" as (
+    -- Bronze layer: raw ingestion of hosts data
+
+
+SELECT *
+FROM read_csv_auto('/home/claude/airbnb_analytics/hosts.csv', header=true)
+  );
+
+[0m18:07:22.633984 [debug] [Thread-1 (]: SQL status: OK in 0.021 seconds
+[0m18:07:22.641730 [debug] [Thread-2 (]: SQL status: OK in 0.036 seconds
+[0m18:07:22.664965 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.665566 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_listings"} */
+alter view "airbnb"."main_bronze"."bronze_listings__dbt_tmp" rename to "bronze_listings"
+[0m18:07:22.667798 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.668251 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_hosts"} */
+alter view "airbnb"."main_bronze"."bronze_hosts__dbt_tmp" rename to "bronze_hosts"
+[0m18:07:22.669318 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.683267 [debug] [Thread-2 (]: SQL status: OK in 0.017 seconds
+[0m18:07:22.696181 [debug] [Thread-3 (]: SQL status: OK in 0.087 seconds
+[0m18:07:22.700015 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.709148 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_reviews"} */
+alter view "airbnb"."main_bronze"."bronze_reviews__dbt_tmp" rename to "bronze_reviews"
+[0m18:07:22.708603 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: COMMIT
+[0m18:07:22.711132 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.711689 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: COMMIT
+[0m18:07:22.705686 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: COMMIT
+[0m18:07:22.712949 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.713383 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: COMMIT
+[0m18:07:22.710564 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.715391 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: COMMIT
+[0m18:07:22.715774 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.716318 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: COMMIT
+[0m18:07:22.717237 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m18:07:22.725386 [debug] [Thread-2 (]: SQL status: OK in 0.012 seconds
+[0m18:07:22.728276 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.bronze_listings"
+[0m18:07:22.725013 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.bronze_hosts"
+[0m18:07:22.729758 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_hosts"} */
+
+      drop view if exists "airbnb"."main_bronze"."bronze_hosts__dbt_backup" cascade
+    
+[0m18:07:22.729317 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_listings"} */
+
+      drop view if exists "airbnb"."main_bronze"."bronze_listings__dbt_backup" cascade
+    
+[0m18:07:22.728918 [debug] [Thread-3 (]: SQL status: OK in 0.012 seconds
+[0m18:07:22.732829 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.bronze_reviews"
+[0m18:07:22.733153 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.bronze_reviews"} */
+
+      drop view if exists "airbnb"."main_bronze"."bronze_reviews__dbt_backup" cascade
+    
+[0m18:07:22.730559 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m18:07:22.736224 [debug] [Thread-1 (]: On model.airbnb_analytics.bronze_hosts: Close
+[0m18:07:22.737040 [debug] [Thread-2 (]: SQL status: OK in 0.006 seconds
+[0m18:07:22.737480 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m18:07:22.740397 [debug] [Thread-3 (]: On model.airbnb_analytics.bronze_reviews: Close
+[0m18:07:22.742306 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b3aa84a0>]}
+[0m18:07:22.739023 [debug] [Thread-2 (]: On model.airbnb_analytics.bronze_listings: Close
+[0m18:07:22.743556 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad6fb290>]}
+[0m18:07:22.743022 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b6a44bf0>]}
+[0m18:07:22.744159 [info ] [Thread-2 (]: 2 of 10 OK created sql view model main_bronze.bronze_listings .................. [[32mOK[0m in 0.22s]
+[0m18:07:22.745725 [debug] [Thread-2 (]: Finished running node model.airbnb_analytics.bronze_listings
+[0m18:07:22.745052 [info ] [Thread-1 (]: 1 of 10 OK created sql view model main_bronze.bronze_hosts ..................... [[32mOK[0m in 0.22s]
+[0m18:07:22.746613 [debug] [Thread-1 (]: Finished running node model.airbnb_analytics.bronze_hosts
+[0m18:07:22.747315 [debug] [Thread-4 (]: Began running node model.airbnb_analytics.silver_hosts
+[0m18:07:22.747747 [info ] [Thread-4 (]: 4 of 10 START sql table model main_silver.silver_hosts ......................... [RUN]
+[0m18:07:22.748427 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly list_airbnb_main_silver, now model.airbnb_analytics.silver_hosts)
+[0m18:07:22.748747 [debug] [Thread-4 (]: Began compiling node model.airbnb_analytics.silver_hosts
+[0m18:07:22.752575 [debug] [Thread-4 (]: Writing injected SQL for node "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.752936 [debug] [Thread-2 (]: Began running node model.airbnb_analytics.silver_listings
+[0m18:07:22.753426 [info ] [Thread-3 (]: 3 of 10 OK created sql view model main_bronze.bronze_reviews ................... [[32mOK[0m in 0.21s]
+[0m18:07:22.755028 [debug] [Thread-3 (]: Finished running node model.airbnb_analytics.bronze_reviews
+[0m18:07:22.754308 [info ] [Thread-2 (]: 5 of 10 START sql table model main_silver.silver_listings ...................... [RUN]
+[0m18:07:22.755674 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.bronze_listings, now model.airbnb_analytics.silver_listings)
+[0m18:07:22.755972 [debug] [Thread-2 (]: Began compiling node model.airbnb_analytics.silver_listings
+[0m18:07:22.759472 [debug] [Thread-2 (]: Writing injected SQL for node "model.airbnb_analytics.silver_listings"
+[0m18:07:22.760038 [debug] [Thread-4 (]: Began executing node model.airbnb_analytics.silver_hosts
+[0m18:07:22.760408 [debug] [Thread-1 (]: Began running node model.airbnb_analytics.silver_reviews
+[0m18:07:22.768892 [debug] [Thread-2 (]: Began executing node model.airbnb_analytics.silver_listings
+[0m18:07:22.768161 [info ] [Thread-1 (]: 6 of 10 START sql table model main_silver.silver_reviews ....................... [RUN]
+[0m18:07:22.784433 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.bronze_hosts, now model.airbnb_analytics.silver_reviews)
+[0m18:07:22.784899 [debug] [Thread-1 (]: Began compiling node model.airbnb_analytics.silver_reviews
+[0m18:07:22.788572 [debug] [Thread-1 (]: Writing injected SQL for node "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.805356 [debug] [Thread-1 (]: Began executing node model.airbnb_analytics.silver_reviews
+[0m18:07:22.802360 [debug] [Thread-4 (]: Writing runtime sql for node "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.804513 [debug] [Thread-2 (]: Writing runtime sql for node "model.airbnb_analytics.silver_listings"
+[0m18:07:22.811499 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.silver_listings"
+[0m18:07:22.811834 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: BEGIN
+[0m18:07:22.812098 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:22.810844 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.812777 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: BEGIN
+[0m18:07:22.813053 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:22.813932 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.814312 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.809657 [debug] [Thread-1 (]: Writing runtime sql for node "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.815518 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.815811 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: BEGIN
+[0m18:07:22.816051 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:22.816790 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.817092 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.817450 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_reviews"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_silver"."silver_reviews__dbt_tmp"
+  
+    as (
+      -- Silver layer: cleaned reviews with full moon flag
+
+
+WITH source AS (
+    SELECT * FROM "airbnb"."main_bronze"."bronze_reviews"
+),
+
+full_moons AS (
+    SELECT CAST(full_moon_date AS DATE) AS full_moon_date
+    FROM "airbnb"."main_seeds"."seed_full_moon_dates"
+),
+
+cleaned AS (
+    SELECT
+        CAST(r.id AS INTEGER)                               AS review_id,
+        CAST(r.listing_id AS INTEGER)                       AS listing_id,
+        CAST(r.reviewer_id AS INTEGER)                      AS reviewer_id,
+        CAST(r.date AS DATE)                                AS review_date,
+        EXTRACT(YEAR FROM CAST(r.date AS DATE))             AS review_year,
+        EXTRACT(MONTH FROM CAST(r.date AS DATE))            AS review_month,
+        TRIM(r.comments)                                    AS comments,
+        TRIM(r.sentiment)                                   AS sentiment,
+        CASE WHEN fm.full_moon_date IS NOT NULL THEN TRUE ELSE FALSE END AS is_full_moon_review
+    FROM source r
+    LEFT JOIN full_moons fm
+        ON CAST(r.date AS DATE) BETWEEN fm.full_moon_date - 1 AND fm.full_moon_date + 1
+    WHERE r.id IS NOT NULL
+)
+
+SELECT * FROM cleaned
+    );
+  
+  
+[0m18:07:22.819089 [debug] [Thread-2 (]: SQL status: OK in 0.007 seconds
+[0m18:07:22.819444 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.silver_listings"
+[0m18:07:22.819790 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_listings"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_silver"."silver_listings__dbt_tmp"
+  
+    as (
+      -- Silver layer: cleaned listings with enrichment
+
+
+WITH source AS (
+    SELECT * FROM "airbnb"."main_bronze"."bronze_listings"
+),
+
+cleaned AS (
+    SELECT
+        CAST(id AS INTEGER)                                 AS listing_id,
+        listing_url,
+        TRIM(name)                                          AS listing_name,
+        TRIM(room_type)                                     AS room_type,
+        CAST(host_id AS INTEGER)                            AS host_id,
+        TRIM(neighbourhood)                                 AS neighbourhood,
+        CAST(price AS DECIMAL(10,2))                        AS price_usd,
+        CAST(minimum_nights AS INTEGER)                     AS minimum_nights,
+        CAST(number_of_reviews AS INTEGER)                  AS number_of_reviews,
+        CAST(availability_365 AS INTEGER)                   AS availability_365,
+        CAST(review_scores_rating AS DECIMAL(4,2))          AS review_scores_rating,
+        CASE
+            WHEN CAST(price AS DECIMAL(10,2)) < 60  THEN 'Budget'
+            WHEN CAST(price AS DECIMAL(10,2)) < 120 THEN 'Mid-range'
+            WHEN CAST(price AS DECIMAL(10,2)) < 200 THEN 'Premium'
+            ELSE 'Luxury'
+        END AS price_category,
+        CASE
+            WHEN CAST(availability_365 AS INTEGER) < 90  THEN 'Low'
+            WHEN CAST(availability_365 AS INTEGER) < 270 THEN 'Medium'
+            ELSE 'High'
+        END AS availability_category
+    FROM source
+    WHERE id IS NOT NULL
+      AND price IS NOT NULL
+      AND CAST(price AS DECIMAL(10,2)) > 0
+)
+
+SELECT * FROM cleaned
+    );
+  
+  
+[0m18:07:22.814623 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_hosts"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_silver"."silver_hosts__dbt_tmp"
+  
+    as (
+      -- Silver layer: cleaned hosts with type casting and deduplication
+
+
+WITH source AS (
+    SELECT * FROM "airbnb"."main_bronze"."bronze_hosts"
+),
+
+cleaned AS (
+    SELECT
+        CAST(id AS INTEGER)                                 AS host_id,
+        TRIM(name)                                          AS host_name,
+        CASE WHEN is_superhost = 't' THEN TRUE ELSE FALSE END AS is_superhost,
+        TRIM(neighbourhood)                                 AS neighbourhood,
+        CAST(host_since AS DATE)                            AS host_since,
+        CAST(number_of_reviews AS INTEGER)                  AS number_of_reviews,
+        DATE_DIFF('year', CAST(host_since AS DATE), CURRENT_DATE) AS years_as_host
+    FROM source
+    WHERE id IS NOT NULL
+      AND name IS NOT NULL
+)
+
+SELECT * FROM cleaned
+    );
+  
+  
+[0m18:07:22.846722 [debug] [Thread-4 (]: SQL status: OK in 0.020 seconds
+[0m18:07:22.855553 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.858531 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_hosts"} */
+alter table "airbnb"."main_silver"."silver_hosts__dbt_tmp" rename to "silver_hosts"
+[0m18:07:22.859504 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.857976 [debug] [Thread-2 (]: SQL status: OK in 0.038 seconds
+[0m18:07:22.872781 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.silver_listings"
+[0m18:07:22.873257 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_listings"} */
+alter table "airbnb"."main_silver"."silver_listings__dbt_tmp" rename to "silver_listings"
+[0m18:07:22.874249 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.881761 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: COMMIT
+[0m18:07:22.882245 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.882561 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: COMMIT
+[0m18:07:22.893955 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: COMMIT
+[0m18:07:22.894516 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.silver_listings"
+[0m18:07:22.895094 [debug] [Thread-4 (]: SQL status: OK in 0.008 seconds
+[0m18:07:22.898113 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.silver_hosts"
+[0m18:07:22.895459 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: COMMIT
+[0m18:07:22.898503 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_hosts"} */
+
+      drop table if exists "airbnb"."main_silver"."silver_hosts__dbt_backup" cascade
+    
+[0m18:07:22.904793 [debug] [Thread-1 (]: SQL status: OK in 0.087 seconds
+[0m18:07:22.908997 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.910358 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_reviews"} */
+alter table "airbnb"."main_silver"."silver_reviews__dbt_tmp" rename to "silver_reviews"
+[0m18:07:22.911227 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m18:07:22.909565 [debug] [Thread-2 (]: SQL status: OK in 0.009 seconds
+[0m18:07:22.909970 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m18:07:22.917061 [debug] [Thread-4 (]: On model.airbnb_analytics.silver_hosts: Close
+[0m18:07:22.917709 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad2f2a50>]}
+[0m18:07:22.913022 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: COMMIT
+[0m18:07:22.918313 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.918602 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: COMMIT
+[0m18:07:22.915592 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.silver_listings"
+[0m18:07:22.919854 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_listings"} */
+
+      drop table if exists "airbnb"."main_silver"."silver_listings__dbt_backup" cascade
+    
+[0m18:07:22.920683 [info ] [Thread-4 (]: 4 of 10 OK created sql table model main_silver.silver_hosts .................... [[32mOK[0m in 0.17s]
+[0m18:07:22.921417 [debug] [Thread-4 (]: Finished running node model.airbnb_analytics.silver_hosts
+[0m18:07:22.923252 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m18:07:22.924884 [debug] [Thread-2 (]: On model.airbnb_analytics.silver_listings: Close
+[0m18:07:22.925294 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m18:07:22.927892 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.silver_reviews"
+[0m18:07:22.928868 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.silver_reviews"} */
+
+      drop table if exists "airbnb"."main_silver"."silver_reviews__dbt_backup" cascade
+    
+[0m18:07:22.929642 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m18:07:22.928518 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b3dd2e70>]}
+[0m18:07:22.931851 [info ] [Thread-2 (]: 5 of 10 OK created sql table model main_silver.silver_listings ................. [[32mOK[0m in 0.17s]
+[0m18:07:22.932730 [debug] [Thread-2 (]: Finished running node model.airbnb_analytics.silver_listings
+[0m18:07:22.931165 [debug] [Thread-1 (]: On model.airbnb_analytics.silver_reviews: Close
+[0m18:07:22.933471 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad2f23c0>]}
+[0m18:07:22.934025 [info ] [Thread-1 (]: 6 of 10 OK created sql table model main_silver.silver_reviews .................. [[32mOK[0m in 0.15s]
+[0m18:07:22.934870 [debug] [Thread-1 (]: Finished running node model.airbnb_analytics.silver_reviews
+[0m18:07:22.935612 [debug] [Thread-3 (]: Began running node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:22.936041 [info ] [Thread-3 (]: 7 of 10 START sql table model main_gold.gold_full_moon_impact .................. [RUN]
+[0m18:07:22.936745 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.bronze_reviews, now model.airbnb_analytics.gold_full_moon_impact)
+[0m18:07:22.937056 [debug] [Thread-3 (]: Began compiling node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:22.942691 [debug] [Thread-3 (]: Writing injected SQL for node "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:22.943135 [debug] [Thread-4 (]: Began running node model.airbnb_analytics.gold_host_performance
+[0m18:07:22.945396 [debug] [Thread-3 (]: Began executing node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:22.943942 [debug] [Thread-1 (]: Began running node model.airbnb_analytics.gold_neighbourhood_stats
+[0m18:07:22.943669 [debug] [Thread-2 (]: Began running node model.airbnb_analytics.gold_monthly_trends
+[0m18:07:22.944535 [info ] [Thread-4 (]: 8 of 10 START sql table model main_gold.gold_host_performance .................. [RUN]
+[0m18:07:22.949973 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.silver_hosts, now model.airbnb_analytics.gold_host_performance)
+[0m18:07:22.950319 [debug] [Thread-4 (]: Began compiling node model.airbnb_analytics.gold_host_performance
+[0m18:07:22.948559 [debug] [Thread-3 (]: Writing runtime sql for node "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:22.954692 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:22.955017 [debug] [Thread-3 (]: On model.airbnb_analytics.gold_full_moon_impact: BEGIN
+[0m18:07:22.955329 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:22.956126 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.956466 [debug] [Thread-3 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:22.956729 [debug] [Thread-3 (]: On model.airbnb_analytics.gold_full_moon_impact: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_full_moon_impact"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_full_moon_impact__dbt_tmp"
+  
+    as (
+      -- Gold: analyse de l'impact des nuits de pleine lune sur les avis
+
+
+WITH reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews")
+
+SELECT
+    is_full_moon_review,
+    sentiment,
+    COUNT(*)                                                AS review_count,
+    ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full_moon_review), 2) AS pct_of_period,
+    review_year
+FROM reviews
+GROUP BY 1, 2, 4
+ORDER BY is_full_moon_review, sentiment
+    );
+  
+  
+[0m18:07:22.957896 [debug] [Thread-3 (]: DuckDB adapter: duckdb error: Binder Error: GROUP BY clause cannot contain aggregates!
+
+LINE 20:     ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full...
+                   ^
+[0m18:07:22.958293 [debug] [Thread-3 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_full_moon_impact"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_full_moon_impact__dbt_tmp"
+  
+    as (
+      -- Gold: analyse de l'impact des nuits de pleine lune sur les avis
+
+
+WITH reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews")
+
+SELECT
+    is_full_moon_review,
+    sentiment,
+    COUNT(*)                                                AS review_count,
+    ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full_moon_review), 2) AS pct_of_period,
+    review_year
+FROM reviews
+GROUP BY 1, 2, 4
+ORDER BY is_full_moon_review, sentiment
+    );
+  
+  
+[0m18:07:22.953860 [debug] [Thread-4 (]: Writing injected SQL for node "model.airbnb_analytics.gold_host_performance"
+[0m18:07:22.959546 [debug] [Thread-4 (]: Began executing node model.airbnb_analytics.gold_host_performance
+[0m18:07:22.949106 [info ] [Thread-1 (]: 10 of 10 START sql table model main_gold.gold_neighbourhood_stats .............. [RUN]
+[0m18:07:22.963990 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.silver_reviews, now model.airbnb_analytics.gold_neighbourhood_stats)
+[0m18:07:22.964389 [debug] [Thread-1 (]: Began compiling node model.airbnb_analytics.gold_neighbourhood_stats
+[0m18:07:22.958600 [debug] [Thread-3 (]: DuckDB adapter: Rolling back transaction.
+[0m18:07:22.968466 [debug] [Thread-3 (]: On model.airbnb_analytics.gold_full_moon_impact: ROLLBACK
+[0m18:07:22.969832 [debug] [Thread-3 (]: Failed to rollback 'model.airbnb_analytics.gold_full_moon_impact'
+[0m18:07:22.970331 [debug] [Thread-3 (]: On model.airbnb_analytics.gold_full_moon_impact: Close
+[0m18:07:22.963168 [debug] [Thread-4 (]: Writing runtime sql for node "model.airbnb_analytics.gold_host_performance"
+[0m18:07:22.971920 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.gold_host_performance"
+[0m18:07:22.972304 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: BEGIN
+[0m18:07:22.949540 [info ] [Thread-2 (]: 9 of 10 START sql table model main_gold.gold_monthly_trends .................... [RUN]
+[0m18:07:22.973021 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.airbnb_analytics.silver_listings, now model.airbnb_analytics.gold_monthly_trends)
+[0m18:07:22.973372 [debug] [Thread-2 (]: Began compiling node model.airbnb_analytics.gold_monthly_trends
+[0m18:07:22.976880 [debug] [Thread-2 (]: Writing injected SQL for node "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:22.977443 [debug] [Thread-2 (]: Began executing node model.airbnb_analytics.gold_monthly_trends
+[0m18:07:22.972575 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:22.967959 [debug] [Thread-1 (]: Writing injected SQL for node "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:22.982001 [debug] [Thread-1 (]: Began executing node model.airbnb_analytics.gold_neighbourhood_stats
+[0m18:07:22.985077 [debug] [Thread-1 (]: Writing runtime sql for node "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:22.981503 [debug] [Thread-4 (]: SQL status: OK in 0.009 seconds
+[0m18:07:22.986315 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.gold_host_performance"
+[0m18:07:22.986731 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_host_performance"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_host_performance__dbt_tmp"
+  
+    as (
+      -- Gold: host-level KPIs
+
+
+WITH hosts AS (SELECT * FROM "airbnb"."main_silver"."silver_hosts"),
+     listings AS (SELECT * FROM "airbnb"."main_silver"."silver_listings"),
+     reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews")
+
+SELECT
+    h.host_id,
+    h.host_name,
+    h.neighbourhood,
+    h.is_superhost,
+    h.years_as_host,
+    COUNT(DISTINCT l.listing_id)                            AS total_listings,
+    AVG(l.price_usd)                                        AS avg_price,
+    AVG(l.review_scores_rating)                             AS avg_rating,
+    SUM(l.number_of_reviews)                                AS total_reviews,
+    AVG(l.availability_365)                                 AS avg_availability
+FROM hosts h
+LEFT JOIN listings l ON h.host_id = l.host_id
+LEFT JOIN reviews r ON l.listing_id = r.listing_id
+GROUP BY 1,2,3,4,5
+    );
+  
+  
+[0m18:07:22.980509 [debug] [Thread-2 (]: Writing runtime sql for node "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:22.991534 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:22.993034 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: BEGIN
+[0m18:07:22.993416 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:22.994155 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.992341 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:22.995008 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: BEGIN
+[0m18:07:22.995324 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:22.995960 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:22.996304 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:22.996606 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_neighbourhood_stats"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_neighbourhood_stats__dbt_tmp"
+  
+    as (
+      -- Gold: neighbourhood-level market analysis
+
+
+WITH listings AS (SELECT * FROM "airbnb"."main_silver"."silver_listings"),
+     reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews")
+
+SELECT
+    l.neighbourhood,
+    COUNT(DISTINCT l.listing_id)                            AS total_listings,
+    AVG(l.price_usd)                                        AS avg_price,
+    MIN(l.price_usd)                                        AS min_price,
+    MAX(l.price_usd)                                        AS max_price,
+    AVG(l.review_scores_rating)                             AS avg_rating,
+    SUM(l.number_of_reviews)                                AS total_reviews,
+    AVG(l.availability_365)                                 AS avg_availability,
+    COUNT(DISTINCT l.host_id)                               AS unique_hosts,
+    COUNT(DISTINCT CASE WHEN l.room_type='Entire home/apt' THEN l.listing_id END) AS entire_homes,
+    COUNT(DISTINCT CASE WHEN l.room_type='Private room' THEN l.listing_id END) AS private_rooms
+FROM listings l
+LEFT JOIN reviews r ON l.listing_id = r.listing_id
+GROUP BY 1
+ORDER BY avg_rating DESC
+    );
+  
+  
+[0m18:07:22.998941 [debug] [Thread-3 (]: Runtime Error in model gold_full_moon_impact (models/gold/gold_full_moon_impact.sql)
+  Binder Error: GROUP BY clause cannot contain aggregates!
+  
+  LINE 20:     ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full...
+                     ^
+[0m18:07:22.999501 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b3b47da0>]}
+[0m18:07:23.000158 [error] [Thread-3 (]: 7 of 10 ERROR creating sql table model main_gold.gold_full_moon_impact ......... [[31mERROR[0m in 0.06s]
+[0m18:07:23.001109 [debug] [Thread-3 (]: Finished running node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:22.994501 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:23.001561 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_monthly_trends"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_monthly_trends__dbt_tmp"
+  
+    as (
+      -- Gold: monthly review trends
+
+
+WITH reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews"),
+     listings AS (SELECT * FROM "airbnb"."main_silver"."silver_listings")
+
+SELECT
+    r.review_year,
+    r.review_month,
+    COUNT(r.review_id)                                      AS total_reviews,
+    COUNT(DISTINCT r.listing_id)                            AS active_listings,
+    AVG(l.price_usd)                                        AS avg_price,
+    COUNT(CASE WHEN r.sentiment = 'positive' THEN 1 END)    AS positive_reviews,
+    COUNT(CASE WHEN r.sentiment = 'negative' THEN 1 END)    AS negative_reviews,
+    COUNT(CASE WHEN r.is_full_moon_review THEN 1 END)       AS full_moon_reviews
+FROM reviews r
+LEFT JOIN listings l ON r.listing_id = l.listing_id
+GROUP BY 1, 2
+ORDER BY 1, 2
+    );
+  
+  
+[0m18:07:23.003928 [debug] [Thread-7 (]: Marking all children of 'model.airbnb_analytics.gold_full_moon_impact' to be skipped because of status 'error'.  Reason: Runtime Error in model gold_full_moon_impact (models/gold/gold_full_moon_impact.sql)
+  Binder Error: GROUP BY clause cannot contain aggregates!
+  
+  LINE 20:     ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full...
+                     ^.
+[0m18:07:23.024822 [debug] [Thread-4 (]: SQL status: OK in 0.032 seconds
+[0m18:07:23.031067 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.gold_host_performance"
+[0m18:07:23.034965 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_host_performance"} */
+alter table "airbnb"."main_gold"."gold_host_performance__dbt_tmp" rename to "gold_host_performance"
+[0m18:07:23.036432 [debug] [Thread-1 (]: SQL status: OK in 0.039 seconds
+[0m18:07:23.033266 [debug] [Thread-2 (]: SQL status: OK in 0.031 seconds
+[0m18:07:23.040841 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m18:07:23.047849 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: COMMIT
+[0m18:07:23.048299 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.gold_host_performance"
+[0m18:07:23.048592 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: COMMIT
+[0m18:07:23.040137 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:23.049767 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_neighbourhood_stats"} */
+alter table "airbnb"."main_gold"."gold_neighbourhood_stats__dbt_tmp" rename to "gold_neighbourhood_stats"
+[0m18:07:23.050730 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:23.052168 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: COMMIT
+[0m18:07:23.046150 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:23.052965 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_monthly_trends"} */
+alter table "airbnb"."main_gold"."gold_monthly_trends__dbt_tmp" rename to "gold_monthly_trends"
+[0m18:07:23.053776 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m18:07:23.052646 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:23.055780 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: COMMIT
+[0m18:07:23.055448 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: COMMIT
+[0m18:07:23.056429 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:23.056708 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: COMMIT
+[0m18:07:23.057820 [debug] [Thread-4 (]: SQL status: OK in 0.009 seconds
+[0m18:07:23.061399 [debug] [Thread-4 (]: Using duckdb connection "model.airbnb_analytics.gold_host_performance"
+[0m18:07:23.061842 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m18:07:23.062224 [debug] [Thread-2 (]: SQL status: OK in 0.005 seconds
+[0m18:07:23.062574 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_host_performance"} */
+
+      drop table if exists "airbnb"."main_gold"."gold_host_performance__dbt_backup" cascade
+    
+[0m18:07:23.068660 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:23.070163 [debug] [Thread-4 (]: On model.airbnb_analytics.gold_host_performance: Close
+[0m18:07:23.065273 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_neighbourhood_stats"
+[0m18:07:23.071340 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_neighbourhood_stats"} */
+
+      drop table if exists "airbnb"."main_gold"."gold_neighbourhood_stats__dbt_backup" cascade
+    
+[0m18:07:23.072137 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m18:07:23.073680 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_neighbourhood_stats: Close
+[0m18:07:23.074274 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad2c3b30>]}
+[0m18:07:23.067642 [debug] [Thread-2 (]: Using duckdb connection "model.airbnb_analytics.gold_monthly_trends"
+[0m18:07:23.075357 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_monthly_trends"} */
+
+      drop table if exists "airbnb"."main_gold"."gold_monthly_trends__dbt_backup" cascade
+    
+[0m18:07:23.076239 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:23.077558 [debug] [Thread-2 (]: On model.airbnb_analytics.gold_monthly_trends: Close
+[0m18:07:23.078087 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad2bccb0>]}
+[0m18:07:23.070923 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3f6ebf8e-3a68-400b-b9d5-e3f10ff2d89f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ad360c50>]}
+[0m18:07:23.074985 [info ] [Thread-1 (]: 10 of 10 OK created sql table model main_gold.gold_neighbourhood_stats ......... [[32mOK[0m in 0.11s]
+[0m18:07:23.079352 [info ] [Thread-4 (]: 8 of 10 OK created sql table model main_gold.gold_host_performance ............. [[32mOK[0m in 0.12s]
+[0m18:07:23.080820 [debug] [Thread-4 (]: Finished running node model.airbnb_analytics.gold_host_performance
+[0m18:07:23.078819 [info ] [Thread-2 (]: 9 of 10 OK created sql table model main_gold.gold_monthly_trends ............... [[32mOK[0m in 0.11s]
+[0m18:07:23.081308 [debug] [Thread-2 (]: Finished running node model.airbnb_analytics.gold_monthly_trends
+[0m18:07:23.080386 [debug] [Thread-1 (]: Finished running node model.airbnb_analytics.gold_neighbourhood_stats
+[0m18:07:23.083442 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:23.083723 [debug] [MainThread]: On master: BEGIN
+[0m18:07:23.083944 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:07:23.084656 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:23.084917 [debug] [MainThread]: On master: COMMIT
+[0m18:07:23.085136 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:23.085393 [debug] [MainThread]: On master: COMMIT
+[0m18:07:23.085814 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:23.086059 [debug] [MainThread]: On master: Close
+[0m18:07:23.086448 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:07:23.086733 [debug] [MainThread]: Connection 'model.airbnb_analytics.gold_full_moon_impact' was properly closed.
+[0m18:07:23.086936 [debug] [MainThread]: Connection 'model.airbnb_analytics.gold_monthly_trends' was properly closed.
+[0m18:07:23.087112 [debug] [MainThread]: Connection 'model.airbnb_analytics.gold_host_performance' was properly closed.
+[0m18:07:23.087338 [debug] [MainThread]: Connection 'model.airbnb_analytics.gold_neighbourhood_stats' was properly closed.
+[0m18:07:23.087676 [info ] [MainThread]: 
+[0m18:07:23.088147 [info ] [MainThread]: Finished running 7 table models, 3 view models in 0 hours 0 minutes and 0.86 seconds (0.86s).
+[0m18:07:23.090424 [debug] [MainThread]: Command end result
+[0m18:07:23.121652 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:23.124318 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:23.131465 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/claude/airbnb_analytics/dbt_project/target/run_results.json
+[0m18:07:23.131872 [info ] [MainThread]: 
+[0m18:07:23.132447 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m18:07:23.133155 [info ] [MainThread]: 
+[0m18:07:23.133763 [error] [MainThread]: [31mFailure in model gold_full_moon_impact (models/gold/gold_full_moon_impact.sql)[0m
+[0m18:07:23.134338 [error] [MainThread]:   Runtime Error in model gold_full_moon_impact (models/gold/gold_full_moon_impact.sql)
+  Binder Error: GROUP BY clause cannot contain aggregates!
+  
+  LINE 20:     ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (PARTITION BY is_full...
+                     ^
+[0m18:07:23.134824 [info ] [MainThread]: 
+[0m18:07:23.135413 [info ] [MainThread]:   compiled code at target/compiled/airbnb_analytics/models/gold/gold_full_moon_impact.sql
+[0m18:07:23.135860 [info ] [MainThread]: 
+[0m18:07:23.136414 [info ] [MainThread]: Done. PASS=9 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=10
+[0m18:07:23.137706 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 1.7220608, "process_in_blocks": "160", "process_kernel_time": 0.18695, "process_mem_max_rss": "205344", "process_out_blocks": "3128", "process_user_time": 3.209756}
+[0m18:07:23.138166 [debug] [MainThread]: Command `dbt run` failed at 18:07:23.138076 after 1.72 seconds
+[0m18:07:23.138569 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b44da0c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b3c82810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44b83b2fc0>]}
+[0m18:07:23.138997 [debug] [MainThread]: Flushing usage events
+[0m18:07:23.189515 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:07:25.548039 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f35d867b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f36019c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f37a6c140>]}
+
+
+============================== 18:07:25.552018 | 4f30a0bd-b90b-4691-a9c4-310a84341d3f ==============================
+[0m18:07:25.552018 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:07:25.552635 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'log_path': '/home/claude/airbnb_analytics/dbt_project/logs', 'static_parser': 'True', 'log_cache_events': 'False', 'profiles_dir': '.', 'quiet': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'version_check': 'True', 'warn_error': 'None', 'log_format': 'default', 'no_print': 'None', 'target_path': 'None', 'indirect_selection': 'eager', 'invocation_command': 'dbt test --profiles-dir .', 'empty': 'None', 'printer_width': '80'}
+[0m18:07:25.809842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f355140b0>]}
+[0m18:07:25.882028 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f35514aa0>]}
+[0m18:07:25.884201 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m18:07:25.981304 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m18:07:26.118276 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:07:26.118983 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:07:26.119346 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:07:26.182605 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f30503440>]}
+[0m18:07:26.292109 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:26.294827 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:26.319053 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f30041040>]}
+[0m18:07:26.319772 [info ] [MainThread]: Found 10 models, 16 data tests, 1 seed, 485 macros
+[0m18:07:26.320202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f3002e0f0>]}
+[0m18:07:26.323082 [info ] [MainThread]: 
+[0m18:07:26.323504 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m18:07:26.323738 [info ] [MainThread]: 
+[0m18:07:26.324338 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m18:07:26.330205 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_silver'
+[0m18:07:26.331193 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_bronze'
+[0m18:07:26.333939 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_seeds'
+[0m18:07:26.351228 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_gold'
+[0m18:07:26.386124 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:26.386675 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:26.387806 [debug] [ThreadPool]: On list_airbnb_main_seeds: BEGIN
+[0m18:07:26.387276 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:26.388297 [debug] [ThreadPool]: On list_airbnb_main_bronze: BEGIN
+[0m18:07:26.388547 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:26.386966 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:26.390898 [debug] [ThreadPool]: On list_airbnb_main_silver: BEGIN
+[0m18:07:26.391308 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:26.388019 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:26.387582 [debug] [ThreadPool]: On list_airbnb_main_gold: BEGIN
+[0m18:07:26.391688 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:26.404981 [debug] [ThreadPool]: SQL status: OK in 0.014 seconds
+[0m18:07:26.405572 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:26.405884 [debug] [ThreadPool]: On list_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_silver"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:26.407114 [debug] [ThreadPool]: SQL status: OK in 0.019 seconds
+[0m18:07:26.407471 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:26.407694 [debug] [ThreadPool]: On list_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_seeds"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_seeds'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:26.409451 [debug] [ThreadPool]: SQL status: OK in 0.018 seconds
+[0m18:07:26.409778 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:26.410018 [debug] [ThreadPool]: On list_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_gold"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:26.410945 [debug] [ThreadPool]: SQL status: OK in 0.022 seconds
+[0m18:07:26.411317 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:26.411566 [debug] [ThreadPool]: On list_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_bronze"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:26.415589 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m18:07:26.417274 [debug] [ThreadPool]: On list_airbnb_main_seeds: ROLLBACK
+[0m18:07:26.418525 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_seeds'
+[0m18:07:26.422922 [debug] [ThreadPool]: On list_airbnb_main_seeds: Close
+[0m18:07:26.422263 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m18:07:26.424491 [debug] [ThreadPool]: On list_airbnb_main_gold: ROLLBACK
+[0m18:07:26.422570 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m18:07:26.426141 [debug] [ThreadPool]: On list_airbnb_main_bronze: ROLLBACK
+[0m18:07:26.421448 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m18:07:26.428624 [debug] [ThreadPool]: On list_airbnb_main_silver: ROLLBACK
+[0m18:07:26.429490 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_silver'
+[0m18:07:26.429753 [debug] [ThreadPool]: On list_airbnb_main_silver: Close
+[0m18:07:26.427214 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_bronze'
+[0m18:07:26.432259 [debug] [ThreadPool]: On list_airbnb_main_bronze: Close
+[0m18:07:26.431443 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_gold'
+[0m18:07:26.433114 [debug] [ThreadPool]: On list_airbnb_main_gold: Close
+[0m18:07:26.434593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4f30a0bd-b90b-4691-a9c4-310a84341d3f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f303300e0>]}
+[0m18:07:26.435217 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:26.435482 [debug] [MainThread]: On master: BEGIN
+[0m18:07:26.435692 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:07:26.436579 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:26.436862 [debug] [MainThread]: On master: COMMIT
+[0m18:07:26.437109 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:26.437372 [debug] [MainThread]: On master: COMMIT
+[0m18:07:26.438247 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:26.438507 [debug] [MainThread]: On master: Close
+[0m18:07:26.441393 [debug] [Thread-1 (]: Began running node test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38
+[0m18:07:26.442110 [debug] [Thread-2 (]: Began running node test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9
+[0m18:07:26.442798 [debug] [Thread-3 (]: Began running node test.airbnb_analytics.assert_no_negative_price
+[0m18:07:26.443363 [debug] [Thread-4 (]: Began running node test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18
+[0m18:07:26.441811 [info ] [Thread-1 (]: 1 of 16 START test accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room  [RUN]
+[0m18:07:26.444181 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airbnb_main_silver, now test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38)
+[0m18:07:26.444533 [debug] [Thread-1 (]: Began compiling node test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38
+[0m18:07:26.442473 [info ] [Thread-2 (]: 2 of 16 START test accepted_values_silver_reviews_sentiment__positive__neutral__negative  [RUN]
+[0m18:07:26.557383 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_airbnb_main_gold, now test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9)
+[0m18:07:26.557872 [debug] [Thread-2 (]: Began compiling node test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9
+[0m18:07:26.443083 [info ] [Thread-3 (]: 3 of 16 START test assert_no_negative_price .................................... [RUN]
+[0m18:07:26.558455 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_airbnb_main_bronze, now test.airbnb_analytics.assert_no_negative_price)
+[0m18:07:26.558816 [debug] [Thread-3 (]: Began compiling node test.airbnb_analytics.assert_no_negative_price
+[0m18:07:26.443630 [info ] [Thread-4 (]: 4 of 16 START test not_null_gold_host_performance_host_id ...................... [RUN]
+[0m18:07:26.559276 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly list_airbnb_main_seeds, now test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18)
+[0m18:07:26.559563 [debug] [Thread-4 (]: Began compiling node test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18
+[0m18:07:26.577049 [debug] [Thread-3 (]: Writing injected SQL for node "test.airbnb_analytics.assert_no_negative_price"
+[0m18:07:26.583315 [debug] [Thread-3 (]: Began executing node test.airbnb_analytics.assert_no_negative_price
+[0m18:07:26.596534 [debug] [Thread-4 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18"
+[0m18:07:26.605933 [debug] [Thread-4 (]: Began executing node test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18
+[0m18:07:26.615558 [debug] [Thread-3 (]: Writing runtime sql for node "test.airbnb_analytics.assert_no_negative_price"
+[0m18:07:26.627619 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.assert_no_negative_price"
+[0m18:07:26.626538 [debug] [Thread-1 (]: Writing injected SQL for node "test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38"
+[0m18:07:26.628494 [debug] [Thread-1 (]: Began executing node test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38
+[0m18:07:26.623497 [debug] [Thread-4 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18"
+[0m18:07:26.631858 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18"
+[0m18:07:26.632257 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18: BEGIN
+[0m18:07:26.632561 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:26.627974 [debug] [Thread-3 (]: On test.airbnb_analytics.assert_no_negative_price: BEGIN
+[0m18:07:26.633915 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:26.623997 [debug] [Thread-2 (]: Writing injected SQL for node "test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9"
+[0m18:07:26.635130 [debug] [Thread-2 (]: Began executing node test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9
+[0m18:07:26.637561 [debug] [Thread-2 (]: Writing runtime sql for node "test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9"
+[0m18:07:26.638223 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9"
+[0m18:07:26.631184 [debug] [Thread-1 (]: Writing runtime sql for node "test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38"
+[0m18:07:26.639031 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38"
+[0m18:07:26.639383 [debug] [Thread-1 (]: On test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38: BEGIN
+[0m18:07:26.634608 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.640051 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.assert_no_negative_price"
+[0m18:07:26.640373 [debug] [Thread-3 (]: On test.airbnb_analytics.assert_no_negative_price: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.assert_no_negative_price"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Test: no listing should have a negative price
+SELECT listing_id, price_usd
+FROM "airbnb"."main_silver"."silver_listings"
+WHERE price_usd < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.633519 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.642310 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18"
+[0m18:07:26.642587 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select host_id
+from "airbnb"."main_gold"."gold_host_performance"
+where host_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.643595 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.639635 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:26.648885 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m18:07:26.641941 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.638535 [debug] [Thread-2 (]: On test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9: BEGIN
+[0m18:07:26.651697 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:26.652597 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.649394 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38"
+[0m18:07:26.653376 [debug] [Thread-1 (]: On test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        room_type as value_field,
+        count(*) as n_records
+
+    from "airbnb"."main_silver"."silver_listings"
+    group by room_type
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Entire home/apt','Private room','Shared room','Hotel room'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.652928 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9"
+[0m18:07:26.654880 [debug] [Thread-2 (]: On test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        sentiment as value_field,
+        count(*) as n_records
+
+    from "airbnb"."main_silver"."silver_reviews"
+    group by sentiment
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'positive','neutral','negative'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.656494 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.660267 [debug] [Thread-2 (]: On test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9: ROLLBACK
+[0m18:07:26.661767 [debug] [Thread-3 (]: On test.airbnb_analytics.assert_no_negative_price: ROLLBACK
+[0m18:07:26.663690 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m18:07:26.663184 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18: ROLLBACK
+[0m18:07:26.666470 [debug] [Thread-4 (]: Failed to rollback 'test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18'
+[0m18:07:26.666829 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18: Close
+[0m18:07:26.665507 [debug] [Thread-1 (]: On test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38: ROLLBACK
+[0m18:07:26.668449 [debug] [Thread-1 (]: Failed to rollback 'test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38'
+[0m18:07:26.668761 [debug] [Thread-1 (]: On test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38: Close
+[0m18:07:26.670063 [debug] [Thread-3 (]: Failed to rollback 'test.airbnb_analytics.assert_no_negative_price'
+[0m18:07:26.670404 [debug] [Thread-3 (]: On test.airbnb_analytics.assert_no_negative_price: Close
+[0m18:07:26.671767 [debug] [Thread-2 (]: Failed to rollback 'test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9'
+[0m18:07:26.672074 [debug] [Thread-2 (]: On test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9: Close
+[0m18:07:26.667567 [info ] [Thread-4 (]: 4 of 16 PASS not_null_gold_host_performance_host_id ............................ [[32mPASS[0m in 0.11s]
+[0m18:07:26.673118 [debug] [Thread-4 (]: Finished running node test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18
+[0m18:07:26.673510 [debug] [Thread-4 (]: Began running node test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465
+[0m18:07:26.673825 [info ] [Thread-4 (]: 5 of 16 START test not_null_gold_neighbourhood_stats_neighbourhood ............. [RUN]
+[0m18:07:26.674370 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_gold_host_performance_host_id.320eedda18, now test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465)
+[0m18:07:26.674729 [debug] [Thread-4 (]: Began compiling node test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465
+[0m18:07:26.681754 [debug] [Thread-4 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465"
+[0m18:07:26.672599 [info ] [Thread-2 (]: 2 of 16 PASS accepted_values_silver_reviews_sentiment__positive__neutral__negative  [[32mPASS[0m in 0.12s]
+[0m18:07:26.682828 [debug] [Thread-2 (]: Finished running node test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9
+[0m18:07:26.683282 [debug] [Thread-2 (]: Began running node test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759
+[0m18:07:26.671007 [info ] [Thread-3 (]: 3 of 16 PASS assert_no_negative_price .......................................... [[32mPASS[0m in 0.11s]
+[0m18:07:26.683985 [debug] [Thread-3 (]: Finished running node test.airbnb_analytics.assert_no_negative_price
+[0m18:07:26.684416 [debug] [Thread-3 (]: Began running node test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc
+[0m18:07:26.669335 [info ] [Thread-1 (]: 1 of 16 PASS accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room  [[32mPASS[0m in 0.23s]
+[0m18:07:26.685050 [debug] [Thread-1 (]: Finished running node test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38
+[0m18:07:26.685402 [debug] [Thread-1 (]: Began running node test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335
+[0m18:07:26.686211 [debug] [Thread-4 (]: Began executing node test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465
+[0m18:07:26.688913 [debug] [Thread-4 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465"
+[0m18:07:26.683590 [info ] [Thread-2 (]: 6 of 16 START test not_null_silver_hosts_host_id ............................... [RUN]
+[0m18:07:26.689699 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.accepted_values_silver_reviews_sentiment__positive__neutral__negative.e60b005fd9, now test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759)
+[0m18:07:26.690035 [debug] [Thread-2 (]: Began compiling node test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759
+[0m18:07:26.684690 [info ] [Thread-3 (]: 7 of 16 START test not_null_silver_hosts_host_name ............................. [RUN]
+[0m18:07:26.695854 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.assert_no_negative_price, now test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc)
+[0m18:07:26.696262 [debug] [Thread-3 (]: Began compiling node test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc
+[0m18:07:26.685711 [info ] [Thread-1 (]: 8 of 16 START test not_null_silver_hosts_is_superhost .......................... [RUN]
+[0m18:07:26.700736 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.accepted_values_silver_listings_room_type__Entire_home_apt__Private_room__Shared_room__Hotel_room.646fa44a38, now test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335)
+[0m18:07:26.701068 [debug] [Thread-1 (]: Began compiling node test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335
+[0m18:07:26.690839 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465"
+[0m18:07:26.705285 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465: BEGIN
+[0m18:07:26.705633 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:26.695337 [debug] [Thread-2 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759"
+[0m18:07:26.707072 [debug] [Thread-2 (]: Began executing node test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759
+[0m18:07:26.700265 [debug] [Thread-3 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc"
+[0m18:07:26.709959 [debug] [Thread-3 (]: Began executing node test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc
+[0m18:07:26.704832 [debug] [Thread-1 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335"
+[0m18:07:26.712975 [debug] [Thread-1 (]: Began executing node test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335
+[0m18:07:26.706500 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.715806 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465"
+[0m18:07:26.716124 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select neighbourhood
+from "airbnb"."main_gold"."gold_neighbourhood_stats"
+where neighbourhood is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.717545 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.712455 [debug] [Thread-3 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc"
+[0m18:07:26.720256 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc"
+[0m18:07:26.709470 [debug] [Thread-2 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759"
+[0m18:07:26.721078 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759"
+[0m18:07:26.721407 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759: BEGIN
+[0m18:07:26.721662 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:26.722391 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.715430 [debug] [Thread-1 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335"
+[0m18:07:26.723282 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335"
+[0m18:07:26.723563 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335: BEGIN
+[0m18:07:26.723797 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:26.724401 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.724668 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335"
+[0m18:07:26.724912 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select is_superhost
+from "airbnb"."main_silver"."silver_hosts"
+where is_superhost is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.725963 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.720586 [debug] [Thread-3 (]: On test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc: BEGIN
+[0m18:07:26.728013 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:26.719499 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465: ROLLBACK
+[0m18:07:26.729665 [debug] [Thread-4 (]: Failed to rollback 'test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465'
+[0m18:07:26.722784 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759"
+[0m18:07:26.730358 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select host_id
+from "airbnb"."main_silver"."silver_hosts"
+where host_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.731541 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.733281 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759: ROLLBACK
+[0m18:07:26.734173 [debug] [Thread-2 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759'
+[0m18:07:26.734477 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759: Close
+[0m18:07:26.728635 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.734858 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc"
+[0m18:07:26.735238 [debug] [Thread-3 (]: On test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select host_name
+from "airbnb"."main_silver"."silver_hosts"
+where host_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.736421 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.738061 [debug] [Thread-3 (]: On test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc: ROLLBACK
+[0m18:07:26.727687 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335: ROLLBACK
+[0m18:07:26.739965 [debug] [Thread-1 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335'
+[0m18:07:26.740316 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335: Close
+[0m18:07:26.730012 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465: Close
+[0m18:07:26.741007 [info ] [Thread-1 (]: 8 of 16 PASS not_null_silver_hosts_is_superhost ................................ [[32mPASS[0m in 0.04s]
+[0m18:07:26.742287 [debug] [Thread-1 (]: Finished running node test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335
+[0m18:07:26.742767 [debug] [Thread-1 (]: Began running node test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06
+[0m18:07:26.741704 [info ] [Thread-4 (]: 5 of 16 PASS not_null_gold_neighbourhood_stats_neighbourhood ................... [[32mPASS[0m in 0.07s]
+[0m18:07:26.744390 [debug] [Thread-4 (]: Finished running node test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465
+[0m18:07:26.743457 [info ] [Thread-2 (]: 6 of 16 PASS not_null_silver_hosts_host_id ..................................... [[32mPASS[0m in 0.05s]
+[0m18:07:26.745378 [debug] [Thread-2 (]: Finished running node test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759
+[0m18:07:26.745741 [debug] [Thread-2 (]: Began running node test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915
+[0m18:07:26.743901 [info ] [Thread-1 (]: 9 of 16 START test not_null_silver_listings_listing_id ......................... [RUN]
+[0m18:07:26.746467 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_hosts_is_superhost.6b7e200335, now test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06)
+[0m18:07:26.744739 [debug] [Thread-4 (]: Began running node test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b
+[0m18:07:26.746018 [info ] [Thread-2 (]: 11 of 16 START test not_null_silver_reviews_review_id .......................... [RUN]
+[0m18:07:26.747501 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_hosts_host_id.ff249a4759, now test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915)
+[0m18:07:26.747793 [debug] [Thread-2 (]: Began compiling node test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915
+[0m18:07:26.746821 [debug] [Thread-1 (]: Began compiling node test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06
+[0m18:07:26.739095 [debug] [Thread-3 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc'
+[0m18:07:26.757238 [debug] [Thread-3 (]: On test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc: Close
+[0m18:07:26.747110 [info ] [Thread-4 (]: 10 of 16 START test not_null_silver_listings_price_usd ......................... [RUN]
+[0m18:07:26.758386 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_gold_neighbourhood_stats_neighbourhood.547712a465, now test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b)
+[0m18:07:26.758737 [debug] [Thread-4 (]: Began compiling node test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b
+[0m18:07:26.752540 [debug] [Thread-2 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915"
+[0m18:07:26.765685 [debug] [Thread-2 (]: Began executing node test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915
+[0m18:07:26.756732 [debug] [Thread-1 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06"
+[0m18:07:26.768699 [debug] [Thread-1 (]: Began executing node test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06
+[0m18:07:26.757904 [info ] [Thread-3 (]: 7 of 16 PASS not_null_silver_hosts_host_name ................................... [[32mPASS[0m in 0.06s]
+[0m18:07:26.771612 [debug] [Thread-3 (]: Finished running node test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc
+[0m18:07:26.771953 [debug] [Thread-3 (]: Began running node test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f
+[0m18:07:26.771054 [debug] [Thread-1 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06"
+[0m18:07:26.772863 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06"
+[0m18:07:26.773260 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06: BEGIN
+[0m18:07:26.773558 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:26.774464 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.772302 [info ] [Thread-3 (]: 12 of 16 START test unique_gold_host_performance_host_id ....................... [RUN]
+[0m18:07:26.775370 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_hosts_host_name.7b914661cc, now test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f)
+[0m18:07:26.764977 [debug] [Thread-4 (]: Writing injected SQL for node "test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b"
+[0m18:07:26.776177 [debug] [Thread-4 (]: Began executing node test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b
+[0m18:07:26.768035 [debug] [Thread-2 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915"
+[0m18:07:26.779415 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915"
+[0m18:07:26.779735 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915: BEGIN
+[0m18:07:26.780022 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:26.780846 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.781208 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915"
+[0m18:07:26.781518 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select review_id
+from "airbnb"."main_silver"."silver_reviews"
+where review_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.775716 [debug] [Thread-3 (]: Began compiling node test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f
+[0m18:07:26.774922 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06"
+[0m18:07:26.790313 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select listing_id
+from "airbnb"."main_silver"."silver_listings"
+where listing_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.791702 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.793449 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06: ROLLBACK
+[0m18:07:26.778724 [debug] [Thread-4 (]: Writing runtime sql for node "test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b"
+[0m18:07:26.795100 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b"
+[0m18:07:26.795452 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b: BEGIN
+[0m18:07:26.795704 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:26.796409 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.796719 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b"
+[0m18:07:26.796986 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select price_usd
+from "airbnb"."main_silver"."silver_listings"
+where price_usd is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.798060 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.782812 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.801499 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915: ROLLBACK
+[0m18:07:26.794449 [debug] [Thread-1 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06'
+[0m18:07:26.802884 [debug] [Thread-1 (]: On test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06: Close
+[0m18:07:26.789783 [debug] [Thread-3 (]: Writing injected SQL for node "test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f"
+[0m18:07:26.804075 [debug] [Thread-3 (]: Began executing node test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f
+[0m18:07:26.802481 [debug] [Thread-2 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915'
+[0m18:07:26.807620 [debug] [Thread-2 (]: On test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915: Close
+[0m18:07:26.803584 [info ] [Thread-1 (]: 9 of 16 PASS not_null_silver_listings_listing_id ............................... [[32mPASS[0m in 0.06s]
+[0m18:07:26.809125 [debug] [Thread-1 (]: Finished running node test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06
+[0m18:07:26.809571 [debug] [Thread-1 (]: Began running node test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801
+[0m18:07:26.809912 [info ] [Thread-1 (]: 13 of 16 START test unique_gold_neighbourhood_stats_neighbourhood .............. [RUN]
+[0m18:07:26.810490 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_listings_listing_id.dd0061bb06, now test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801)
+[0m18:07:26.810928 [debug] [Thread-1 (]: Began compiling node test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801
+[0m18:07:26.807178 [debug] [Thread-3 (]: Writing runtime sql for node "test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f"
+[0m18:07:26.816795 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f"
+[0m18:07:26.817210 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f: BEGIN
+[0m18:07:26.817522 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:26.818438 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.799797 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b: ROLLBACK
+[0m18:07:26.808547 [info ] [Thread-2 (]: 11 of 16 PASS not_null_silver_reviews_review_id ................................ [[32mPASS[0m in 0.06s]
+[0m18:07:26.820700 [debug] [Thread-2 (]: Finished running node test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915
+[0m18:07:26.821123 [debug] [Thread-2 (]: Began running node test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8
+[0m18:07:26.819945 [debug] [Thread-4 (]: Failed to rollback 'test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b'
+[0m18:07:26.821891 [debug] [Thread-4 (]: On test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b: Close
+[0m18:07:26.818942 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f"
+[0m18:07:26.821497 [info ] [Thread-2 (]: 14 of 16 START test unique_silver_hosts_host_id ................................ [RUN]
+[0m18:07:26.823712 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_reviews_review_id.0650711915, now test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8)
+[0m18:07:26.824029 [debug] [Thread-2 (]: Began compiling node test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8
+[0m18:07:26.823285 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    host_id as unique_field,
+    count(*) as n_records
+
+from "airbnb"."main_gold"."gold_host_performance"
+where host_id is not null
+group by host_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.822734 [info ] [Thread-4 (]: 10 of 16 PASS not_null_silver_listings_price_usd ............................... [[32mPASS[0m in 0.06s]
+[0m18:07:26.829728 [debug] [Thread-4 (]: Finished running node test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b
+[0m18:07:26.816000 [debug] [Thread-1 (]: Writing injected SQL for node "test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801"
+[0m18:07:26.830831 [debug] [Thread-1 (]: Began executing node test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801
+[0m18:07:26.830129 [debug] [Thread-4 (]: Began running node test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456
+[0m18:07:26.834923 [info ] [Thread-4 (]: 15 of 16 START test unique_silver_listings_listing_id .......................... [RUN]
+[0m18:07:26.835487 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.not_null_silver_listings_price_usd.140cbf4d2b, now test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456)
+[0m18:07:26.835836 [debug] [Thread-4 (]: Began compiling node test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456
+[0m18:07:26.828945 [debug] [Thread-2 (]: Writing injected SQL for node "test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8"
+[0m18:07:26.841494 [debug] [Thread-2 (]: Began executing node test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8
+[0m18:07:26.833486 [debug] [Thread-1 (]: Writing runtime sql for node "test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801"
+[0m18:07:26.844845 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801"
+[0m18:07:26.845249 [debug] [Thread-1 (]: On test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801: BEGIN
+[0m18:07:26.845555 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:26.846408 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.840814 [debug] [Thread-4 (]: Writing injected SQL for node "test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456"
+[0m18:07:26.848536 [debug] [Thread-4 (]: Began executing node test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456
+[0m18:07:26.847850 [debug] [Thread-3 (]: SQL status: OK in 0.018 seconds
+[0m18:07:26.856106 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f: ROLLBACK
+[0m18:07:26.844047 [debug] [Thread-2 (]: Writing runtime sql for node "test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8"
+[0m18:07:26.846809 [debug] [Thread-1 (]: Using duckdb connection "test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801"
+[0m18:07:26.857439 [debug] [Thread-1 (]: On test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    neighbourhood as unique_field,
+    count(*) as n_records
+
+from "airbnb"."main_gold"."gold_neighbourhood_stats"
+where neighbourhood is not null
+group by neighbourhood
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.856965 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8"
+[0m18:07:26.858869 [debug] [Thread-2 (]: On test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8: BEGIN
+[0m18:07:26.859223 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:07:26.859983 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.860366 [debug] [Thread-2 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8"
+[0m18:07:26.860677 [debug] [Thread-2 (]: On test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    host_id as unique_field,
+    count(*) as n_records
+
+from "airbnb"."main_silver"."silver_hosts"
+where host_id is not null
+group by host_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.862374 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.853551 [debug] [Thread-4 (]: Writing runtime sql for node "test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456"
+[0m18:07:26.863168 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456"
+[0m18:07:26.863486 [debug] [Thread-4 (]: On test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456: BEGIN
+[0m18:07:26.863768 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m18:07:26.864406 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.864717 [debug] [Thread-4 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456"
+[0m18:07:26.865004 [debug] [Thread-4 (]: On test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    listing_id as unique_field,
+    count(*) as n_records
+
+from "airbnb"."main_silver"."silver_listings"
+where listing_id is not null
+group by listing_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.866503 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.868973 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m18:07:26.870019 [debug] [Thread-3 (]: Failed to rollback 'test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f'
+[0m18:07:26.874418 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f: Close
+[0m18:07:26.875246 [info ] [Thread-3 (]: 12 of 16 PASS unique_gold_host_performance_host_id ............................. [[32mPASS[0m in 0.10s]
+[0m18:07:26.875856 [debug] [Thread-3 (]: Finished running node test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f
+[0m18:07:26.876285 [debug] [Thread-3 (]: Began running node test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e
+[0m18:07:26.871976 [debug] [Thread-2 (]: On test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8: ROLLBACK
+[0m18:07:26.879553 [debug] [Thread-2 (]: Failed to rollback 'test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8'
+[0m18:07:26.879876 [debug] [Thread-2 (]: On test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8: Close
+[0m18:07:26.878482 [info ] [Thread-3 (]: 16 of 16 START test unique_silver_reviews_review_id ............................ [RUN]
+[0m18:07:26.880962 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.airbnb_analytics.unique_gold_host_performance_host_id.9991c0164f, now test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e)
+[0m18:07:26.881332 [debug] [Thread-3 (]: Began compiling node test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e
+[0m18:07:26.873845 [debug] [Thread-4 (]: On test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456: ROLLBACK
+[0m18:07:26.887397 [debug] [Thread-4 (]: Failed to rollback 'test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456'
+[0m18:07:26.887740 [debug] [Thread-4 (]: On test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456: Close
+[0m18:07:26.878043 [debug] [Thread-1 (]: On test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801: ROLLBACK
+[0m18:07:26.889298 [debug] [Thread-1 (]: Failed to rollback 'test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801'
+[0m18:07:26.889608 [debug] [Thread-1 (]: On test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801: Close
+[0m18:07:26.880541 [info ] [Thread-2 (]: 14 of 16 PASS unique_silver_hosts_host_id ...................................... [[32mPASS[0m in 0.06s]
+[0m18:07:26.890764 [debug] [Thread-2 (]: Finished running node test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8
+[0m18:07:26.886328 [debug] [Thread-3 (]: Writing injected SQL for node "test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e"
+[0m18:07:26.888441 [info ] [Thread-4 (]: 15 of 16 PASS unique_silver_listings_listing_id ................................ [[32mPASS[0m in 0.05s]
+[0m18:07:26.891677 [debug] [Thread-4 (]: Finished running node test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456
+[0m18:07:26.892186 [debug] [Thread-3 (]: Began executing node test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e
+[0m18:07:26.894906 [debug] [Thread-3 (]: Writing runtime sql for node "test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e"
+[0m18:07:26.890130 [info ] [Thread-1 (]: 13 of 16 PASS unique_gold_neighbourhood_stats_neighbourhood .................... [[32mPASS[0m in 0.08s]
+[0m18:07:26.895830 [debug] [Thread-1 (]: Finished running node test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801
+[0m18:07:26.896502 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e"
+[0m18:07:26.896829 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e: BEGIN
+[0m18:07:26.897080 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m18:07:26.898024 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.898392 [debug] [Thread-3 (]: Using duckdb connection "test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e"
+[0m18:07:26.898724 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    review_id as unique_field,
+    count(*) as n_records
+
+from "airbnb"."main_silver"."silver_reviews"
+where review_id is not null
+group by review_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:07:26.900382 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m18:07:26.902195 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e: ROLLBACK
+[0m18:07:26.903203 [debug] [Thread-3 (]: Failed to rollback 'test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e'
+[0m18:07:26.903610 [debug] [Thread-3 (]: On test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e: Close
+[0m18:07:26.904315 [info ] [Thread-3 (]: 16 of 16 PASS unique_silver_reviews_review_id .................................. [[32mPASS[0m in 0.02s]
+[0m18:07:26.904861 [debug] [Thread-3 (]: Finished running node test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e
+[0m18:07:26.906985 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:26.907338 [debug] [MainThread]: On master: BEGIN
+[0m18:07:26.907618 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:07:26.908406 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:26.908707 [debug] [MainThread]: On master: COMMIT
+[0m18:07:26.908961 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:26.909225 [debug] [MainThread]: On master: COMMIT
+[0m18:07:26.910018 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:26.910350 [debug] [MainThread]: On master: Close
+[0m18:07:26.910849 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:07:26.911099 [debug] [MainThread]: Connection 'test.airbnb_analytics.unique_gold_neighbourhood_stats_neighbourhood.06b4fa0801' was properly closed.
+[0m18:07:26.911335 [debug] [MainThread]: Connection 'test.airbnb_analytics.unique_silver_reviews_review_id.9c3eedf80e' was properly closed.
+[0m18:07:26.911509 [debug] [MainThread]: Connection 'test.airbnb_analytics.unique_silver_listings_listing_id.c2492e2456' was properly closed.
+[0m18:07:26.911705 [debug] [MainThread]: Connection 'test.airbnb_analytics.unique_silver_hosts_host_id.efa41184a8' was properly closed.
+[0m18:07:26.911996 [info ] [MainThread]: 
+[0m18:07:26.912347 [info ] [MainThread]: Finished running 16 data tests in 0 hours 0 minutes and 0.59 seconds (0.59s).
+[0m18:07:26.914960 [debug] [MainThread]: Command end result
+[0m18:07:26.946038 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:26.949045 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:26.957046 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/claude/airbnb_analytics/dbt_project/target/run_results.json
+[0m18:07:26.957548 [info ] [MainThread]: 
+[0m18:07:26.957923 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:07:26.958224 [info ] [MainThread]: 
+[0m18:07:26.958499 [info ] [MainThread]: Done. PASS=16 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=16
+[0m18:07:26.959667 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.4769884, "process_in_blocks": "0", "process_kernel_time": 0.143451, "process_mem_max_rss": "167504", "process_out_blocks": "2944", "process_user_time": 2.912697}
+[0m18:07:26.960169 [debug] [MainThread]: Command `dbt test` succeeded at 18:07:26.960035 after 1.48 seconds
+[0m18:07:26.960526 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f3527f200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f2dcccd70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f34c5a8d0>]}
+[0m18:07:26.960873 [debug] [MainThread]: Flushing usage events
+[0m18:07:27.000186 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:07:37.805985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5abd88680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5aba8e060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5ac336990>]}
+
+
+============================== 18:07:37.809771 | 87452ee4-b2b2-422c-a825-e412f271677a ==============================
+[0m18:07:37.809771 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:07:37.810432 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run --profiles-dir . --select gold_full_moon_impact', 'static_parser': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'log_path': '/home/claude/airbnb_analytics/dbt_project/logs', 'use_experimental_parser': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'printer_width': '80', 'target_path': 'None', 'write_json': 'True', 'debug': 'False', 'no_print': 'None', 'profiles_dir': '.', 'log_format': 'default', 'version_check': 'True', 'warn_error': 'None'}
+[0m18:07:38.058679 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a6b1d670>]}
+[0m18:07:38.129617 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5ab051310>]}
+[0m18:07:38.131793 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m18:07:38.227473 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m18:07:38.357337 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m18:07:38.358254 [debug] [MainThread]: Partial parsing: updated file: airbnb_analytics://models/gold/gold_full_moon_impact.sql
+[0m18:07:38.727554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a63f05c0>]}
+[0m18:07:38.958055 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:38.961072 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:38.973228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a630db50>]}
+[0m18:07:38.973854 [info ] [MainThread]: Found 10 models, 16 data tests, 1 seed, 485 macros
+[0m18:07:38.974238 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a66b9eb0>]}
+[0m18:07:38.976355 [info ] [MainThread]: 
+[0m18:07:38.976744 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m18:07:38.976989 [info ] [MainThread]: 
+[0m18:07:38.977531 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m18:07:38.978583 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb'
+[0m18:07:39.012864 [debug] [ThreadPool]: Using duckdb connection "list_airbnb"
+[0m18:07:39.013430 [debug] [ThreadPool]: On list_airbnb: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"airbnb"'
+    
+  
+  
+[0m18:07:39.013691 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:39.029522 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m18:07:39.031696 [debug] [ThreadPool]: On list_airbnb: Close
+[0m18:07:39.032714 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airbnb, now create_airbnb_main_gold)
+[0m18:07:39.033253 [debug] [ThreadPool]: Creating schema "database: "airbnb"
+schema: "main_gold"
+"
+[0m18:07:39.047388 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:39.048146 [debug] [ThreadPool]: On create_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_gold"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='airbnb'
+        and type='sqlite'
+    
+  
+[0m18:07:39.048579 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:39.050580 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m18:07:39.053106 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:39.053596 [debug] [ThreadPool]: On create_airbnb_main_gold: BEGIN
+[0m18:07:39.054450 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:39.054903 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:39.055363 [debug] [ThreadPool]: On create_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "create_airbnb_main_gold"} */
+
+    
+    
+        create schema if not exists "airbnb"."main_gold"
+    
+[0m18:07:39.056440 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:39.057890 [debug] [ThreadPool]: On create_airbnb_main_gold: COMMIT
+[0m18:07:39.058395 [debug] [ThreadPool]: Using duckdb connection "create_airbnb_main_gold"
+[0m18:07:39.058832 [debug] [ThreadPool]: On create_airbnb_main_gold: COMMIT
+[0m18:07:39.059543 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m18:07:39.059938 [debug] [ThreadPool]: On create_airbnb_main_gold: Close
+[0m18:07:39.071077 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_gold'
+[0m18:07:39.071638 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airbnb_main_gold, now list_airbnb_main_silver)
+[0m18:07:39.088480 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:39.091517 [debug] [ThreadPool]: On list_airbnb_main_gold: BEGIN
+[0m18:07:39.091869 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:39.089407 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:39.093061 [debug] [ThreadPool]: On list_airbnb_main_silver: BEGIN
+[0m18:07:39.093462 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:07:39.090113 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_bronze'
+[0m18:07:39.098029 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:39.090916 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_airbnb_main_seeds'
+[0m18:07:39.101668 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:39.102153 [debug] [ThreadPool]: On list_airbnb_main_seeds: BEGIN
+[0m18:07:39.094476 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:39.103614 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_silver"
+[0m18:07:39.104082 [debug] [ThreadPool]: On list_airbnb_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_silver"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:39.103198 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m18:07:39.106819 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_gold"
+[0m18:07:39.107173 [debug] [ThreadPool]: On list_airbnb_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_gold"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:39.098471 [debug] [ThreadPool]: On list_airbnb_main_bronze: BEGIN
+[0m18:07:39.108984 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:39.109691 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m18:07:39.109966 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_bronze"
+[0m18:07:39.110275 [debug] [ThreadPool]: On list_airbnb_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_bronze"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:39.112061 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m18:07:39.113731 [debug] [ThreadPool]: On list_airbnb_main_silver: ROLLBACK
+[0m18:07:39.102511 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:07:39.117939 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m18:07:39.118271 [debug] [ThreadPool]: Using duckdb connection "list_airbnb_main_seeds"
+[0m18:07:39.117263 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m18:07:39.120364 [debug] [ThreadPool]: On list_airbnb_main_gold: ROLLBACK
+[0m18:07:39.116357 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_silver'
+[0m18:07:39.118513 [debug] [ThreadPool]: On list_airbnb_main_seeds: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "connection_name": "list_airbnb_main_seeds"} */
+select
+      'airbnb' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_seeds'
+    and lower(table_catalog) = 'airbnb'
+  
+[0m18:07:39.124296 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m18:07:39.121844 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m18:07:39.125733 [debug] [ThreadPool]: On list_airbnb_main_bronze: ROLLBACK
+[0m18:07:39.122164 [debug] [ThreadPool]: On list_airbnb_main_silver: Close
+[0m18:07:39.121541 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_gold'
+[0m18:07:39.126401 [debug] [ThreadPool]: On list_airbnb_main_gold: Close
+[0m18:07:39.128315 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_bronze'
+[0m18:07:39.128558 [debug] [ThreadPool]: On list_airbnb_main_bronze: Close
+[0m18:07:39.130428 [debug] [ThreadPool]: On list_airbnb_main_seeds: ROLLBACK
+[0m18:07:39.131325 [debug] [ThreadPool]: Failed to rollback 'list_airbnb_main_seeds'
+[0m18:07:39.131566 [debug] [ThreadPool]: On list_airbnb_main_seeds: Close
+[0m18:07:39.132784 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5ab053620>]}
+[0m18:07:39.133355 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:39.133606 [debug] [MainThread]: On master: BEGIN
+[0m18:07:39.133814 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:07:39.134523 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:39.135028 [debug] [MainThread]: On master: COMMIT
+[0m18:07:39.135281 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:39.135482 [debug] [MainThread]: On master: COMMIT
+[0m18:07:39.136057 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:39.136315 [debug] [MainThread]: On master: Close
+[0m18:07:39.138864 [debug] [Thread-1 (]: Began running node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:39.139502 [info ] [Thread-1 (]: 1 of 1 START sql table model main_gold.gold_full_moon_impact ................... [RUN]
+[0m18:07:39.139965 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airbnb_main_seeds, now model.airbnb_analytics.gold_full_moon_impact)
+[0m18:07:39.140340 [debug] [Thread-1 (]: Began compiling node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:39.149307 [debug] [Thread-1 (]: Writing injected SQL for node "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.150202 [debug] [Thread-1 (]: Began executing node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:39.187172 [debug] [Thread-1 (]: Writing runtime sql for node "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.188257 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.188648 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: BEGIN
+[0m18:07:39.188913 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:07:39.189916 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:39.190287 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.190560 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_full_moon_impact"} */
+
+  
+    
+    
+
+    create  table
+      "airbnb"."main_gold"."gold_full_moon_impact__dbt_tmp"
+  
+    as (
+      -- Gold: analyse de l'impact des nuits de pleine lune sur les avis
+
+
+WITH reviews AS (SELECT * FROM "airbnb"."main_silver"."silver_reviews"),
+
+base AS (
+    SELECT
+        is_full_moon_review,
+        sentiment,
+        review_year,
+        COUNT(*) AS review_count
+    FROM reviews
+    GROUP BY 1, 2, 3
+),
+
+totals AS (
+    SELECT is_full_moon_review, review_year, SUM(review_count) AS period_total
+    FROM base
+    GROUP BY 1, 2
+)
+
+SELECT
+    b.is_full_moon_review,
+    b.sentiment,
+    b.review_year,
+    b.review_count,
+    ROUND(b.review_count * 100.0 / t.period_total, 2) AS pct_of_period
+FROM base b
+JOIN totals t ON b.is_full_moon_review = t.is_full_moon_review AND b.review_year = t.review_year
+ORDER BY b.is_full_moon_review, b.review_year, b.sentiment
+    );
+  
+  
+[0m18:07:39.196138 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m18:07:39.203692 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.204234 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_full_moon_impact"} */
+alter table "airbnb"."main_gold"."gold_full_moon_impact__dbt_tmp" rename to "gold_full_moon_impact"
+[0m18:07:39.205327 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:39.223341 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: COMMIT
+[0m18:07:39.223888 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.224351 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: COMMIT
+[0m18:07:39.252455 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m18:07:39.259585 [debug] [Thread-1 (]: Using duckdb connection "model.airbnb_analytics.gold_full_moon_impact"
+[0m18:07:39.260186 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "airbnb_duckdb", "target_name": "dev", "node_id": "model.airbnb_analytics.gold_full_moon_impact"} */
+
+      drop table if exists "airbnb"."main_gold"."gold_full_moon_impact__dbt_backup" cascade
+    
+[0m18:07:39.261185 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m18:07:39.263969 [debug] [Thread-1 (]: On model.airbnb_analytics.gold_full_moon_impact: Close
+[0m18:07:39.265972 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '87452ee4-b2b2-422c-a825-e412f271677a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a589fda0>]}
+[0m18:07:39.266830 [info ] [Thread-1 (]: 1 of 1 OK created sql table model main_gold.gold_full_moon_impact .............. [[32mOK[0m in 0.12s]
+[0m18:07:39.267431 [debug] [Thread-1 (]: Finished running node model.airbnb_analytics.gold_full_moon_impact
+[0m18:07:39.269211 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:39.269574 [debug] [MainThread]: On master: BEGIN
+[0m18:07:39.269860 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:07:39.270729 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m18:07:39.271145 [debug] [MainThread]: On master: COMMIT
+[0m18:07:39.271419 [debug] [MainThread]: Using duckdb connection "master"
+[0m18:07:39.271628 [debug] [MainThread]: On master: COMMIT
+[0m18:07:39.272186 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m18:07:39.272432 [debug] [MainThread]: On master: Close
+[0m18:07:39.272793 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:07:39.273024 [debug] [MainThread]: Connection 'list_airbnb_main_silver' was properly closed.
+[0m18:07:39.273212 [debug] [MainThread]: Connection 'list_airbnb_main_gold' was properly closed.
+[0m18:07:39.273374 [debug] [MainThread]: Connection 'list_airbnb_main_bronze' was properly closed.
+[0m18:07:39.273582 [debug] [MainThread]: Connection 'model.airbnb_analytics.gold_full_moon_impact' was properly closed.
+[0m18:07:39.273831 [info ] [MainThread]: 
+[0m18:07:39.274160 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.30 seconds (0.30s).
+[0m18:07:39.274852 [debug] [MainThread]: Command end result
+[0m18:07:39.304737 [debug] [MainThread]: Wrote artifact WritableManifest to /home/claude/airbnb_analytics/dbt_project/target/manifest.json
+[0m18:07:39.307494 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/claude/airbnb_analytics/dbt_project/target/semantic_manifest.json
+[0m18:07:39.313782 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/claude/airbnb_analytics/dbt_project/target/run_results.json
+[0m18:07:39.314243 [info ] [MainThread]: 
+[0m18:07:39.314685 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:07:39.314965 [info ] [MainThread]: 
+[0m18:07:39.315276 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m18:07:39.316235 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.5753341, "process_in_blocks": "0", "process_kernel_time": 0.150765, "process_mem_max_rss": "168788", "process_out_blocks": "3720", "process_user_time": 2.979875}
+[0m18:07:39.316712 [debug] [MainThread]: Command `dbt run` succeeded at 18:07:39.316606 after 1.58 seconds
+[0m18:07:39.317102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5aba5ac60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5aba5b050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5a58c7f80>]}
+[0m18:07:39.317434 [debug] [MainThread]: Flushing usage events
+[0m18:07:39.396179 [debug] [MainThread]: An error was encountered while trying to flush usage events

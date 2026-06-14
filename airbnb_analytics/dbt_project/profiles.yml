@@ -1,0 +1,7 @@
+airbnb_duckdb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /home/claude/airbnb_analytics/airbnb.duckdb
+      threads: 4

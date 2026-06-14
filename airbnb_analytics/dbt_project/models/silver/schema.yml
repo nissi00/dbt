@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: silver_hosts
+    description: "Cleaned and typed hosts table"
+    columns:
+      - name: host_id
+        description: "Unique host identifier"
+        tests:
+          - unique
+          - not_null
+      - name: host_name
+        tests:
+          - not_null
+      - name: is_superhost
+        tests:
+          - not_null
+
+  - name: silver_listings
+    description: "Cleaned listings with price categorization"
+    columns:
+      - name: listing_id
+        tests:
+          - unique
+          - not_null
+      - name: price_usd
+        description: "Nightly price in USD"
+        tests:
+          - not_null
+      - name: room_type
+        tests:
+          - accepted_values:
+              values: ['Entire home/apt', 'Private room', 'Shared room', 'Hotel room']
+
+  - name: silver_reviews
+    description: "Reviews enriched with full moon flag"
+    columns:
+      - name: review_id
+        tests:
+          - unique
+          - not_null
+      - name: sentiment
+        tests:
+          - accepted_values:
+              values: ['positive', 'neutral', 'negative']
