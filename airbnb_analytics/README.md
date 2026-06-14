@@ -85,8 +85,8 @@ streamlit run streamlit_app.py
 
 | Tâche | Membre |
 |-------|--------|
-| Architecture & Bronze | Membre 1 |
-| Silver & Tests qualité | Membre 2 |
-| Gold & KPIs | Membre 1 |
-| Dashboard Streamlit | Membre 2 |
+| Architecture & Bronze |etien nissi|
+| Silver & Tests qualité | etien  nissi |
+| Gold & KPIs | don  cédric |
+| Dashboard Streamlit | don cédric |
 | README & Documentation | Les deux |
